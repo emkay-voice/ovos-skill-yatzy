@@ -18,5 +18,8 @@
  "yatzy.points": "Pontos (tu – Emkay)",
  "yatzy.dice_kind": "Dados",
  "yatzy.intro": "Yatzy com a Emkay pela voz - as regras escandinavas, quinze linhas. Diz lança, guarda os dados que quiseres, e diz onde vai - ou lança os teus próprios dados e diz à Emkay o que tiraste. A Emkay lança os dela no ecrã e trata das duas folhas. Diz \"jogar yatzy\".",
- "yatzy.rules": "Regras • Cinco dados, três lançamentos por vez. Depois de um lançamento, guarda os dados que quiseres e lança o resto outra vez - ou para. • Depois a vez vai para uma das tuas 15 linhas - cada linha uma vez. Se os dados não servirem, uma linha recebe 0. • Uns a seis: a soma desses dados. 63 ou mais em cima dá um bónus de 50. • Um par, dois pares, trinca e quadra: a soma desses dados. Sequência menor 1-5: 15. Sequência maior 2-6: 20. Full house (três e dois): a soma. Chance: os cinco. Yatzy (cinco iguais): 50. • Quando as duas folhas estiverem cheias, ganha quem tiver mais pontos. Dados a sério? Lança e diz à Emkay o que tiraste: 3 3 5 6 1."
+ "yatzy.rules": "Regras • Cinco dados, três lançamentos por vez. Depois de um lançamento, guarda os dados que quiseres e lança o resto outra vez - ou para. • Depois a vez vai para uma das tuas 15 linhas - cada linha uma vez. Se os dados não servirem, uma linha recebe 0. • Uns a seis: a soma desses dados. 63 ou mais em cima dá um bónus de 50. • Um par, dois pares, trinca e quadra: a soma desses dados. Sequência menor 1-5: 15. Sequência maior 2-6: 20. Full house (três e dois): a soma. Chance: os cinco. Yatzy (cinco iguais): 50. • Quando as duas folhas estiverem cheias, ganha quem tiver mais pontos. Dados a sério? Lança e diz à Emkay o que tiraste: 3 3 5 6 1.",
+ "yatzy.dice_label": "Os teus dados",
+ "yatzy.dice_screen": "No ecrã",
+ "yatzy.dice_real": "Dados a sério - dizes à Emkay"
 }

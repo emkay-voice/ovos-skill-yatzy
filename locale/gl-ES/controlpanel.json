@@ -18,5 +18,8 @@
  "yatzy.points": "Puntos (ti – Emkay)",
  "yatzy.dice_kind": "Dados",
  "yatzy.intro": "Yatzy con Emkay coa voz - as regras escandinavas, quince liñas. Di tira, garda os dados que queiras, e di onde vai - ou tira os teus propios dados e dille a Emkay o que sacaches. Emkay tira os seus na pantalla e leva as dúas follas. Di \"xoga ao yatzy\".",
- "yatzy.rules": "Regras • Cinco dados, tres tiradas por quenda. Despois dunha tirada, garda os dados que queiras e volve tirar o resto - ou para. • Logo a quenda vai a unha das túas 15 liñas - cada liña unha vez. Se os dados non encaixan, unha liña recibe 0. • Uns a seises: a suma deses dados. 63 ou máis arriba dan un bonus de 50. • Un par, dous pares, trío e póker: a suma deses dados. Escaleira pequena 1-5: 15. Escaleira grande 2-6: 20. Full (tres e dous): a suma. Azar: os cinco. Yatzy (cinco iguais): 50. • Cando as dúas follas están cheas, gaña quen teña máis puntos. Dados de verdade? Tira e dille a Emkay o que sacaches: 3 3 5 6 1."
+ "yatzy.rules": "Regras • Cinco dados, tres tiradas por quenda. Despois dunha tirada, garda os dados que queiras e volve tirar o resto - ou para. • Logo a quenda vai a unha das túas 15 liñas - cada liña unha vez. Se os dados non encaixan, unha liña recibe 0. • Uns a seises: a suma deses dados. 63 ou máis arriba dan un bonus de 50. • Un par, dous pares, trío e póker: a suma deses dados. Escaleira pequena 1-5: 15. Escaleira grande 2-6: 20. Full (tres e dous): a suma. Azar: os cinco. Yatzy (cinco iguais): 50. • Cando as dúas follas están cheas, gaña quen teña máis puntos. Dados de verdade? Tira e dille a Emkay o que sacaches: 3 3 5 6 1.",
+ "yatzy.dice_label": "Os teus dados",
+ "yatzy.dice_screen": "Na pantalla",
+ "yatzy.dice_real": "Dados de verdade - dislle a Emkay"
 }

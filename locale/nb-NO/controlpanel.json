@@ -18,5 +18,8 @@
  "yatzy.points": "Poeng (du – Emkay)",
  "yatzy.dice_kind": "Terninger",
  "yatzy.intro": "Yatzy med Emkay med stemmen - de skandinaviske reglene, femten rader. Si kast, behold de terningene du vil, og si hvor det skal - eller kast med dine egne terninger og si til Emkay hva du fikk. Emkay kaster sine på skjermen og holder styr på begge lappene. Si \"spill yatzy\".",
- "yatzy.rules": "Regler • Fem terninger, tre kast per tur. Etter et kast beholder du de terningene du vil og kaster resten på nytt - eller stopper. • Så skrives turen på en av dine 15 rader - hver rad én gang. Passer ikke terningene, får en rad 0. • Enere til seksere: summen av de terningene. 63 eller mer i de seks øverste gir en bonus på 50. • Ett par, to par, tre like og fire like: summen av de terningene. Liten straight 1-5: 15. Stor straight 2-6: 20. Hus (tre og to): summen. Sjanse: alle fem. Yatzy (fem like): 50. • Når begge lappene er fulle, vinner flest poeng. Ekte terninger? Kast og si til Emkay hva du fikk: 3 3 5 6 1."
+ "yatzy.rules": "Regler • Fem terninger, tre kast per tur. Etter et kast beholder du de terningene du vil og kaster resten på nytt - eller stopper. • Så skrives turen på en av dine 15 rader - hver rad én gang. Passer ikke terningene, får en rad 0. • Enere til seksere: summen av de terningene. 63 eller mer i de seks øverste gir en bonus på 50. • Ett par, to par, tre like og fire like: summen av de terningene. Liten straight 1-5: 15. Stor straight 2-6: 20. Hus (tre og to): summen. Sjanse: alle fem. Yatzy (fem like): 50. • Når begge lappene er fulle, vinner flest poeng. Ekte terninger? Kast og si til Emkay hva du fikk: 3 3 5 6 1.",
+ "yatzy.dice_label": "Dine terninger",
+ "yatzy.dice_screen": "På skjermen",
+ "yatzy.dice_real": "Ekte terninger - du sier det til Emkay"
 }

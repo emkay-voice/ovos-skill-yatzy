@@ -93,6 +93,22 @@
        "label": "yatzy.layout_landscape"
       }
      ]
+    },
+    {
+     "name": "dice",
+     "label": "yatzy.dice_label",
+     "type": "select",
+     "default": "screen",
+     "options": [
+      {
+       "value": "screen",
+       "label": "yatzy.dice_screen"
+      },
+      {
+       "value": "real",
+       "label": "yatzy.dice_real"
+      }
+     ]
     }
    ]
   }

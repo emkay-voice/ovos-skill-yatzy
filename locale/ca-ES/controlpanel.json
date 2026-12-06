@@ -18,5 +18,8 @@
  "yatzy.points": "Punts (tu – Emkay)",
  "yatzy.dice_kind": "Daus",
  "yatzy.intro": "Yatzy amb l'Emkay amb la veu - les regles escandinaves, quinze línies. Digues tira, guarda els daus que vulguis, i digues on va - o tira els teus propis daus i digues a l'Emkay què has tret. L'Emkay tira els seus a la pantalla i porta els dos fulls. Digues \"juga a yatzy\".",
- "yatzy.rules": "Regles • Cinc daus, tres tirades per torn. Després d'una tirada, guarda els daus que vulguis i torna a tirar la resta - o para. • Després el torn va a una de les teves 15 línies - cada línia una vegada. Si els daus no encaixen, una línia rep 0. • Uns a sisos: la suma d'aquests daus. 63 o més a dalt donen un bonus de 50. • Una parella, dues parelles, trio i pòquer: la suma d'aquests daus. Escala petita 1-5: 15. Escala gran 2-6: 20. Full (tres i dos): la suma. Atzar: els cinc. Yatzy (cinc iguals): 50. • Quan els dos fulls són plens, guanya qui té més punts. Daus de veritat? Tira i digues a l'Emkay què has tret: 3 3 5 6 1."
+ "yatzy.rules": "Regles • Cinc daus, tres tirades per torn. Després d'una tirada, guarda els daus que vulguis i torna a tirar la resta - o para. • Després el torn va a una de les teves 15 línies - cada línia una vegada. Si els daus no encaixen, una línia rep 0. • Uns a sisos: la suma d'aquests daus. 63 o més a dalt donen un bonus de 50. • Una parella, dues parelles, trio i pòquer: la suma d'aquests daus. Escala petita 1-5: 15. Escala gran 2-6: 20. Full (tres i dos): la suma. Atzar: els cinc. Yatzy (cinc iguals): 50. • Quan els dos fulls són plens, guanya qui té més punts. Daus de veritat? Tira i digues a l'Emkay què has tret: 3 3 5 6 1.",
+ "yatzy.dice_label": "Els teus daus",
+ "yatzy.dice_screen": "A la pantalla",
+ "yatzy.dice_real": "Daus de veritat - ho dius a l'Emkay"
 }

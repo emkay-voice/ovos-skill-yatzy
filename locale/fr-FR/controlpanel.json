@@ -18,5 +18,8 @@
  "yatzy.points": "Points (toi – Emkay)",
  "yatzy.dice_kind": "Dés",
  "yatzy.intro": "Le Yatzy avec Emkay, à la voix - les règles scandinaves, quinze lignes. Dis lance, garde les dés que tu veux, et dis où ça va - ou lance tes propres dés et dis à Emkay ce que tu as. Emkay lance les siens à l'écran et tient les deux feuilles. Dis \"joue au yatzy\".",
- "yatzy.rules": "Règles • Cinq dés, trois lancers par tour. Après un lancer, garde les dés que tu veux et relance le reste - ou arrête-toi. • Puis le tour va sur une de tes 15 lignes - chaque ligne une fois. Si les dés ne vont pas, une ligne reçoit 0. • As à six : la somme de ces dés. 63 ou plus en haut donne un bonus de 50. • Une paire, deux paires, brelan et carré : la somme de ces dés. Petite suite 1-5 : 15. Grande suite 2-6 : 20. Full (trois et deux) : la somme. Chance : les cinq. Yatzy (cinq pareils) : 50. • Quand les deux feuilles sont pleines, le plus de points gagne. De vrais dés ? Lance et dis à Emkay ce que tu as : 3 3 5 6 1."
+ "yatzy.rules": "Règles • Cinq dés, trois lancers par tour. Après un lancer, garde les dés que tu veux et relance le reste - ou arrête-toi. • Puis le tour va sur une de tes 15 lignes - chaque ligne une fois. Si les dés ne vont pas, une ligne reçoit 0. • As à six : la somme de ces dés. 63 ou plus en haut donne un bonus de 50. • Une paire, deux paires, brelan et carré : la somme de ces dés. Petite suite 1-5 : 15. Grande suite 2-6 : 20. Full (trois et deux) : la somme. Chance : les cinq. Yatzy (cinq pareils) : 50. • Quand les deux feuilles sont pleines, le plus de points gagne. De vrais dés ? Lance et dis à Emkay ce que tu as : 3 3 5 6 1.",
+ "yatzy.dice_label": "Tes dés",
+ "yatzy.dice_screen": "À l'écran",
+ "yatzy.dice_real": "De vrais dés - tu le dis à Emkay"
 }
