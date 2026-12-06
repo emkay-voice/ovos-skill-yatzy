@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy with Emkay, by voice - the Scandinavian rules, fifteen lines. Say roll, keep the dice you like, and say where it goes - or roll your own dice and tell Emkay what you got. Emkay rolls its own on the screen and keeps both score sheets. Say \"play yatzy\".",
+  "examples": [
+    "play yatzy",
+    "roll",
+    "keep the fives",
+    "keep 6 6 4",
+    "on sixes",
+    "full house",
+    "what is left",
+    "play yatzy with real dice",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

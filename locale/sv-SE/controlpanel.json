@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "Spelet",
+ "yatzy.none": "Inget sparat spel – säg spela för att starta ett.",
+ "yatzy.playing": "Spelet pågår nu.",
+ "yatzy.play": "Spela på enheten",
+ "yatzy.started": "Det startar på enheten.",
+ "yatzy.reset": "Börja om",
+ "yatzy.was_reset": "Det sparade spelet är borta.",
+ "yatzy.confirm_reset": "Släng det sparade spelet?",
+ "yatzy.stop": "Stoppa spelet",
+ "yatzy.settings": "Inställningar",
+ "yatzy.pictures": "Visa bilder",
+ "yatzy.layout": "Skärmens riktning",
+ "yatzy.layout_auto": "Som skärmen står",
+ "yatzy.layout_portrait": "Stående",
+ "yatzy.layout_landscape": "Liggande",
+ "yatzy.points": "Poäng (du – Emkay)",
+ "yatzy.dice_kind": "Tärningar",
+ "yatzy.intro": "Yatzy med Emkay med rösten - de skandinaviska reglerna, femton rader. Säg slå, spara de tärningar du vill, och säg var det ska - eller slå med dina egna tärningar och säg till Emkay vad du fick. Emkay slår sina på skärmen och håller koll på båda protokollen. Säg \"spela yatzy\".",
+ "yatzy.rules": "Regler • Fem tärningar, tre slag per tur. Efter ett slag sparar du de tärningar du vill och slår om resten - eller slutar. • Sedan skrivs turen på en av dina 15 rader - varje rad en gång. Passar tärningarna inte får en rad 0. • Ettor till sexor: summan av de tärningarna. 63 eller mer i de sex översta ger en bonus på 50. • Ett par, två par, tretal och fyrtal: summan av de tärningarna. Liten stege 1-5: 15. Stor stege 2-6: 20. Kåk (tre och två): summan. Chans: alla fem. Yatzy (fem lika): 50. • När båda protokollen är fulla vinner flest poäng. Riktiga tärningar? Slå och säg till Emkay vad du fick: 3 3 5 6 1."
+}

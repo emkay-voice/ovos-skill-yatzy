@@ -1,0 +1,310 @@
+{
+ "lang": "pt",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "os dados",
+  "uma partida de yatzy"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "você começa",
+  "comece você",
+  "emkay começa"
+ ],
+ "real_dice": [
+  "com dados de verdade",
+  "dados de verdade",
+  "meus próprios dados"
+ ],
+ "screen_dice": [
+  "com os dados na tela",
+  "na tela",
+  "jogue por mim"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu digo"
+ ],
+ "status_q": [
+  "placar",
+  "quantos pontos",
+  "situação",
+  "como estou"
+ ],
+ "open_q": [
+  "o que falta",
+  "quais linhas faltam",
+  "o que está livre",
+  "o que posso usar"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "o que você tirou",
+  "o que você fez",
+  "o que você marcou"
+ ],
+ "hint": [
+  "uma dica",
+  "me dá uma dica",
+  "me ajuda",
+  "o que eu guardo",
+  "o que eu faço",
+  "onde eu marco"
+ ],
+ "keep": [
+  "guarde",
+  "guardo",
+  "fico com",
+  "segura"
+ ],
+ "roll": [
+  "jogue",
+  "jogar",
+  "de novo",
+  "rola",
+  "jogue os dados"
+ ],
+ "all": [
+  "todos",
+  "tudo",
+  "todos os dados"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Cinco dados, três jogadas por vez. Depois de uma jogada, guarde os dados que quiser e jogue o resto de novo - ou pare.",
+  "Depois a vez vai para uma das suas 15 linhas - cada linha uma vez. Se os dados não servirem, uma linha recebe 0.",
+  "Uns a seis: a soma desses dados. 63 ou mais em cima dá um bônus de 50.",
+  "Um par, dois pares, trinca e quadra: a soma desses dados. Sequência menor 1-5: 15. Sequência maior 2-6: 20. Full house (três e dois): a soma. Chance: os cinco. Yatzy (cinco iguais): 50.",
+  "Quando as duas folhas estiverem cheias, ganha quem tiver mais pontos. Dados de verdade? Jogue e diga para a Emkay o que tirou: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Uns",
+  "twos": "Dois",
+  "threes": "Três",
+  "fours": "Quatros",
+  "fives": "Cincos",
+  "sixes": "Seis",
+  "pair": "Um par",
+  "two_pairs": "Dois pares",
+  "three_kind": "Trinca",
+  "four_kind": "Quadra",
+  "small": "Sequência menor",
+  "large": "Sequência maior",
+  "house": "Full house",
+  "chance": "Chance",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "uns",
+   "os uns"
+  ],
+  "twos": [
+   "dois",
+   "os dois"
+  ],
+  "threes": [
+   "três",
+   "os três"
+  ],
+  "fours": [
+   "quatros",
+   "os quatros"
+  ],
+  "fives": [
+   "cincos",
+   "os cincos"
+  ],
+  "sixes": [
+   "seis",
+   "os seis"
+  ],
+  "pair": [
+   "um par",
+   "par",
+   "um par"
+  ],
+  "two_pairs": [
+   "dois pares",
+   "dois pares"
+  ],
+  "three_kind": [
+   "trinca",
+   "trinca",
+   "três iguais"
+  ],
+  "four_kind": [
+   "quadra",
+   "quadra",
+   "quatro iguais"
+  ],
+  "small": [
+   "sequência menor",
+   "sequencia menor",
+   "sequência pequena"
+  ],
+  "large": [
+   "sequência maior",
+   "sequencia maior",
+   "sequência grande"
+  ],
+  "house": [
+   "full house",
+   "full"
+  ],
+  "chance": [
+   "chance",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "uns",
+   "os uns"
+  ],
+  "2": [
+   "os dois"
+  ],
+  "3": [
+   "os três"
+  ],
+  "4": [
+   "quatros",
+   "os quatros"
+  ],
+  "5": [
+   "cincos",
+   "os cincos"
+  ],
+  "6": [
+   "os seis"
+  ]
+ },
+ "say": {
+  "intro": "Bem-vindo ao Yatzy!",
+  "welcome_back": "Bem-vindo de volta ao Yatzy.",
+  "bye": "O jogo está salvo. Diga jogar yatzy para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhum",
+  "nothing": "nenhum",
+  "intro_rules": "Jogamos alternando: três jogadas com cinco dados, e a vez vai para uma de quinze linhas. Diga jogue, guarde os dados que quiser - guarde os cincos - e diga onde vai: nos seis, full house.",
+  "intro_real": "Jogamos alternando: você joga seus próprios dados, no máximo três vezes, e me diz o que tirou - 3 3 5 6 1 - e depois onde vai: nos seis, full house. Eu jogo os meus na tela.",
+  "i_start": "Eu começo.",
+  "your_turn": "Sua vez - diga jogue.",
+  "your_turn_real": "Sua vez - jogue seus dados e me diga o que tirou.",
+  "you_rolled": "Você tirou {dice}.",
+  "roll_again": "Guarde alguns e jogue de novo (jogadas restantes: {n}), ou diga onde vai.",
+  "last_roll": "Essa foi a última jogada - onde vai?",
+  "you_scored": "{score} em {cat}.",
+  "i_scored": "Marco {score} em {cat}.",
+  "bonus_you": "Com isso você ganha o bônus de 50!",
+  "bonus_me": "Com isso eu ganho o bônus de 50.",
+  "i_rolled": "Eu tiro {dice}.",
+  "i_keep_roll": "Guardo {dice} e jogo de novo.",
+  "i_roll_all": "Jogo todos de novo.",
+  "status": "Você tem {you} pontos, eu tenho {me}.",
+  "open": "Faltam: {cats}.",
+  "used": "{cat} já foi usada.",
+  "roll_first": "Jogue primeiro - diga jogue.",
+  "roll_first_real": "Jogue primeiro, e me diga o que tirou.",
+  "no_rolls": "Não há mais jogadas - diga onde vai.",
+  "five_dice": "Ouvi {n} dados - me diga os cinco.",
+  "real_say": "Me diga os cinco dados que você tirou, por exemplo 3 3 5 6 1.",
+  "kept_all": "Então diga onde vai.",
+  "keep_what": "Quais? Você tem {dice}.",
+  "say_what": "Diga jogue, quais dados guarda, ou onde vai.",
+  "hint_keep": "Eu guardaria {dice}.",
+  "hint_score": "Eu marcaria em {cat} por {score}.",
+  "you_win": "{you} a {me} - você ganha! Muito bem jogado! Diga novo jogo para outro.",
+  "i_win": "{me} a {you} - eu ganho. Bom jogo! Diga novo jogo para outro.",
+  "draw": "{you} a {you} - é empate.",
+  "help": "Diga jogue. Guarde dados pelo número - guarde 6 6 4 - ou pelo nome - guarde os cincos - e jogue de novo. Diga onde vai - nos seis, dois pares, chance. Pergunte o que falta, o placar, ou peça uma dica.",
+  "help_real": "Jogue seus próprios dados e diga o que tirou - 3 3 5 6 1. Jogue de novo e me diga os cinco dados outra vez. Diga onde vai - nos seis, dois pares, chance. Pergunte o que falta, o placar, ou peça uma dica."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "your_turn": "Sua vez",
+  "rolls_left": "jogadas restantes: {n}",
+  "bonus": "Bônus",
+  "total": "Total",
+  "won": "Você ganhou!",
+  "lost": "Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy com a Emkay pela voz - as regras escandinavas, quinze linhas. Diga jogue, guarde os dados que quiser, e diga onde vai - ou jogue seus próprios dados e diga para a Emkay o que tirou. A Emkay joga os dela na tela e cuida das duas folhas. Diga \"jogar yatzy\".",
+  "examples": [
+   "jogar yatzy",
+   "jogue",
+   "guarde os cincos",
+   "guarde 6 6 4",
+   "nos seis",
+   "full house",
+   "o que falta",
+   "jogar yatzy com dados de verdade",
+   "mostre as regras"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "points": "Pontos (você – Emkay)",
+  "dice_kind": "Dados"
+ },
+ "cp_dice": {
+  "label": "Seus dados",
+  "screen": "Na tela",
+  "real": "Dados de verdade - você diz para a Emkay"
+ }
+}

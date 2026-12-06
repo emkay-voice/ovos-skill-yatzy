@@ -1,0 +1,100 @@
+{
+ "controlpanel": 1,
+ "id": "yatzy",
+ "title": "yatzy.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.yatzy.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "yatzy.intro"
+  },
+  {
+   "type": "text",
+   "text": "yatzy.rules"
+  },
+  {
+   "type": "status",
+   "heading": "yatzy.game",
+   "query": "ovos.yatzy.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "yatzy.none",
+     "when": "!saved"
+    },
+    {
+     "text": "yatzy.playing",
+     "when": "playing"
+    },
+    {
+     "label": "yatzy.points",
+     "value": "{points}",
+     "when": "saved"
+    },
+    {
+     "label": "yatzy.dice_kind",
+     "value": "{dice_kind}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "yatzy.play",
+     "send": "ovos.yatzy.start",
+     "done": "yatzy.started",
+     "when": "!playing"
+    },
+    {
+     "label": "yatzy.reset",
+     "send": "ovos.yatzy.reset",
+     "done": "yatzy.was_reset",
+     "when": "saved",
+     "confirm": "yatzy.confirm_reset"
+    },
+    {
+     "label": "yatzy.stop",
+     "send": "ovos.yatzy.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "yatzy.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "yatzy.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "yatzy.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "yatzy.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "yatzy.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "yatzy.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

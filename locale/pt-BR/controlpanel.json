@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "O jogo",
+ "yatzy.none": "Nenhum jogo salvo – diga jogar para começar um.",
+ "yatzy.playing": "O jogo está em andamento.",
+ "yatzy.play": "Jogar no aparelho",
+ "yatzy.started": "Começa no aparelho.",
+ "yatzy.reset": "Começar de novo",
+ "yatzy.was_reset": "O jogo salvo foi apagado.",
+ "yatzy.confirm_reset": "Apagar o jogo salvo?",
+ "yatzy.stop": "Parar o jogo",
+ "yatzy.settings": "Configurações",
+ "yatzy.pictures": "Mostrar imagens",
+ "yatzy.layout": "Orientação da tela",
+ "yatzy.layout_auto": "Como a tela está",
+ "yatzy.layout_portrait": "Retrato",
+ "yatzy.layout_landscape": "Paisagem",
+ "yatzy.points": "Pontos (você – Emkay)",
+ "yatzy.dice_kind": "Dados",
+ "yatzy.intro": "Yatzy com a Emkay pela voz - as regras escandinavas, quinze linhas. Diga jogue, guarde os dados que quiser, e diga onde vai - ou jogue seus próprios dados e diga para a Emkay o que tirou. A Emkay joga os dela na tela e cuida das duas folhas. Diga \"jogar yatzy\".",
+ "yatzy.rules": "Regras • Cinco dados, três jogadas por vez. Depois de uma jogada, guarde os dados que quiser e jogue o resto de novo - ou pare. • Depois a vez vai para uma das suas 15 linhas - cada linha uma vez. Se os dados não servirem, uma linha recebe 0. • Uns a seis: a soma desses dados. 63 ou mais em cima dá um bônus de 50. • Um par, dois pares, trinca e quadra: a soma desses dados. Sequência menor 1-5: 15. Sequência maior 2-6: 20. Full house (três e dois): a soma. Chance: os cinco. Yatzy (cinco iguais): 50. • Quando as duas folhas estiverem cheias, ganha quem tiver mais pontos. Dados de verdade? Jogue e diga para a Emkay o que tirou: 3 3 5 6 1."
+}

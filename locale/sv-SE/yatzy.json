@@ -1,0 +1,311 @@
+{
+ "lang": "sv",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "tärningar",
+  "ett parti yatzy"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "emkay_first": [
+  "du börjar",
+  "börja du",
+  "emkay börjar"
+ ],
+ "real_dice": [
+  "med riktiga tärningar",
+  "riktiga tärningar",
+  "mina egna tärningar"
+ ],
+ "screen_dice": [
+  "med tärningar på skärmen",
+  "på skärmen",
+  "du slår för mig"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga"
+ ],
+ "status_q": [
+  "ställningen",
+  "hur många poäng",
+  "status",
+  "hur går det"
+ ],
+ "open_q": [
+  "vad är kvar",
+  "vilka rader är kvar",
+  "vad är ledigt",
+  "vad kan jag använda"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad fick du",
+  "vad gjorde du",
+  "vad skrev du"
+ ],
+ "hint": [
+  "ett tips",
+  "ge mig ett tips",
+  "hjälp mig",
+  "vad ska jag spara",
+  "vad ska jag göra",
+  "var ska jag skriva det"
+ ],
+ "keep": [
+  "spara",
+  "behåll",
+  "håll"
+ ],
+ "roll": [
+  "slå",
+  "slå igen",
+  "kasta",
+  "rulla",
+  "igen"
+ ],
+ "all": [
+  "alla",
+  "allihop",
+  "allt"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Fem tärningar, tre slag per tur. Efter ett slag sparar du de tärningar du vill och slår om resten - eller slutar.",
+  "Sedan skrivs turen på en av dina 15 rader - varje rad en gång. Passar tärningarna inte får en rad 0.",
+  "Ettor till sexor: summan av de tärningarna. 63 eller mer i de sex översta ger en bonus på 50.",
+  "Ett par, två par, tretal och fyrtal: summan av de tärningarna. Liten stege 1-5: 15. Stor stege 2-6: 20. Kåk (tre och två): summan. Chans: alla fem. Yatzy (fem lika): 50.",
+  "När båda protokollen är fulla vinner flest poäng. Riktiga tärningar? Slå och säg till Emkay vad du fick: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Ettor",
+  "twos": "Tvåor",
+  "threes": "Treor",
+  "fours": "Fyror",
+  "fives": "Femmor",
+  "sixes": "Sexor",
+  "pair": "Ett par",
+  "two_pairs": "Två par",
+  "three_kind": "Tretal",
+  "four_kind": "Fyrtal",
+  "small": "Liten stege",
+  "large": "Stor stege",
+  "house": "Kåk",
+  "chance": "Chans",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "ettor",
+   "ettorna"
+  ],
+  "twos": [
+   "tvåor",
+   "tvåorna"
+  ],
+  "threes": [
+   "treor",
+   "treorna"
+  ],
+  "fours": [
+   "fyror",
+   "fyrorna"
+  ],
+  "fives": [
+   "femmor",
+   "femmorna"
+  ],
+  "sixes": [
+   "sexor",
+   "sexorna"
+  ],
+  "pair": [
+   "ett par",
+   "par",
+   "ett par"
+  ],
+  "two_pairs": [
+   "två par",
+   "två par"
+  ],
+  "three_kind": [
+   "tretal",
+   "tre lika"
+  ],
+  "four_kind": [
+   "fyrtal",
+   "fyra lika"
+  ],
+  "small": [
+   "liten stege",
+   "liten stege",
+   "lilla stegen"
+  ],
+  "large": [
+   "stor stege",
+   "stora stegen"
+  ],
+  "house": [
+   "kåk",
+   "kåk",
+   "full house"
+  ],
+  "chance": [
+   "chans",
+   "chans",
+   "chansen"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "ettor",
+   "ettorna"
+  ],
+  "2": [
+   "tvåor",
+   "tvåorna"
+  ],
+  "3": [
+   "treor",
+   "treorna"
+  ],
+  "4": [
+   "fyror",
+   "fyrorna"
+  ],
+  "5": [
+   "femmor",
+   "femmorna"
+  ],
+  "6": [
+   "sexor",
+   "sexorna"
+  ]
+ },
+ "say": {
+  "intro": "Välkommen till Yatzy!",
+  "welcome_back": "Välkommen tillbaka till Yatzy.",
+  "bye": "Spelet är sparat. Säg spela yatzy för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "nothing": "inga",
+  "intro_rules": "Vi turas om: tre slag med fem tärningar, och turen skrivs på en av femton rader. Säg slå, spara de tärningar du vill - spara femmorna - och säg var det ska: på sexor, kåk.",
+  "intro_real": "Vi turas om: du slår med dina egna tärningar, högst tre gånger, och säger vad du fick - 3 3 5 6 1 - och sedan var det ska: på sexor, kåk. Jag slår mina på skärmen.",
+  "i_start": "Jag börjar.",
+  "your_turn": "Din tur - säg slå.",
+  "your_turn_real": "Din tur - slå med dina tärningar och säg vad du fick.",
+  "you_rolled": "Du slog {dice}.",
+  "roll_again": "Spara några och slå igen ({n} slag kvar), eller säg var det ska.",
+  "last_roll": "Det var sista slaget - var ska det?",
+  "you_scored": "{score} på {cat}.",
+  "i_scored": "Jag skriver {score} på {cat}.",
+  "bonus_you": "Då får du bonusen på 50!",
+  "bonus_me": "Då får jag bonusen på 50.",
+  "i_rolled": "Jag slår {dice}.",
+  "i_keep_roll": "Jag sparar {dice} och slår igen.",
+  "i_roll_all": "Jag slår om alla.",
+  "status": "Du har {you} poäng, jag har {me}.",
+  "open": "Kvar: {cats}.",
+  "used": "{cat} är redan använd.",
+  "roll_first": "Slå först - säg slå.",
+  "roll_first_real": "Slå först, och säg vad du fick.",
+  "no_rolls": "Inga fler slag - säg var det ska.",
+  "five_dice": "Jag hörde {n} tärningar - säg alla fem.",
+  "real_say": "Säg de fem tärningar du slog, till exempel 3 3 5 6 1.",
+  "kept_all": "Säg då var det ska.",
+  "keep_what": "Vilka? Du har {dice}.",
+  "say_what": "Säg slå, vilka tärningar du sparar, eller var det ska.",
+  "hint_keep": "Jag skulle spara {dice}.",
+  "hint_score": "Jag skulle skriva det på {cat} för {score}.",
+  "you_win": "{you} mot {me} - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "i_win": "{me} mot {you} - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "draw": "{you} var - det blir oavgjort.",
+  "help": "Säg slå. Spara tärningar med siffran - spara 6 6 4 - eller med namnet - spara femmorna - och slå igen. Säg var det ska - på sexor, två par, chans. Fråga vad som är kvar, ställningen, eller om ett tips.",
+  "help_real": "Slå med dina egna tärningar och säg vad du fick - 3 3 5 6 1. Slå igen och säg de fem tärningarna igen. Säg var det ska - på sexor, två par, chans. Fråga vad som är kvar, ställningen, eller om ett tips."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "rolls_left": "{n} slag kvar",
+  "bonus": "Bonus",
+  "total": "Summa",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Oavgjort"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy med Emkay med rösten - de skandinaviska reglerna, femton rader. Säg slå, spara de tärningar du vill, och säg var det ska - eller slå med dina egna tärningar och säg till Emkay vad du fick. Emkay slår sina på skärmen och håller koll på båda protokollen. Säg \"spela yatzy\".",
+  "examples": [
+   "spela yatzy",
+   "slå",
+   "spara femmorna",
+   "spara 6 6 4",
+   "på sexor",
+   "kåk",
+   "vad är kvar",
+   "spela yatzy med riktiga tärningar",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "points": "Poäng (du – Emkay)",
+  "dice_kind": "Tärningar"
+ },
+ "cp_dice": {
+  "label": "Dina tärningar",
+  "screen": "På skärmen",
+  "real": "Riktiga tärningar - du säger till Emkay"
+ }
+}

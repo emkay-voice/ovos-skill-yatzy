@@ -1,0 +1,318 @@
+{
+ "lang": "en",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "a game of yatzy",
+  "dice"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "emkay_first": [
+  "you start",
+  "you begin",
+  "emkay starts"
+ ],
+ "real_dice": [
+  "with real dice",
+  "real dice",
+  "my own dice",
+  "with my dice"
+ ],
+ "screen_dice": [
+  "with screen dice",
+  "on the screen",
+  "you roll for me"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say"
+ ],
+ "status_q": [
+  "score",
+  "how many points",
+  "status",
+  "how am i doing"
+ ],
+ "open_q": [
+  "what is left",
+  "which lines are left",
+  "what is open",
+  "what can i use"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you get",
+  "what did you do",
+  "what was your score"
+ ],
+ "hint": [
+  "hint",
+  "a hint",
+  "help me",
+  "what should i keep",
+  "what should i do",
+  "where should i put it"
+ ],
+ "keep": [
+  "keep",
+  "hold",
+  "save"
+ ],
+ "roll": [
+  "roll",
+  "roll again",
+  "throw",
+  "roll the dice",
+  "roll them",
+  "again"
+ ],
+ "all": [
+  "all",
+  "all of them",
+  "everything"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "Five dice, three rolls a turn. After a roll, keep the dice you like and roll the rest again - or stop.",
+  "Then put the turn on one of your 15 lines - each line once. If the dice do not fit, a line gets 0.",
+  "Ones to sixes: the sum of those dice. 63 or more in the top six gives a bonus of 50.",
+  "One pair, two pairs, three and four of a kind: the sum of those dice. Small straight 1-5: 15. Large straight 2-6: 20. Full house (three and two): the sum. Chance: all five. Yatzy (five the same): 50.",
+  "When both sheets are full, the most points wins. Real dice? Roll and tell Emkay what you got: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Ones",
+  "twos": "Twos",
+  "threes": "Threes",
+  "fours": "Fours",
+  "fives": "Fives",
+  "sixes": "Sixes",
+  "pair": "One pair",
+  "two_pairs": "Two pairs",
+  "three_kind": "Three of a kind",
+  "four_kind": "Four of a kind",
+  "small": "Small straight",
+  "large": "Large straight",
+  "house": "Full house",
+  "chance": "Chance",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "ones",
+   "the ones",
+   "aces"
+  ],
+  "twos": [
+   "twos",
+   "the twos"
+  ],
+  "threes": [
+   "threes",
+   "the threes"
+  ],
+  "fours": [
+   "fours",
+   "the fours"
+  ],
+  "fives": [
+   "fives",
+   "the fives"
+  ],
+  "sixes": [
+   "sixes",
+   "the sixes"
+  ],
+  "pair": [
+   "one pair",
+   "pair",
+   "a pair"
+  ],
+  "two_pairs": [
+   "two pairs",
+   "two pair"
+  ],
+  "three_kind": [
+   "three of a kind",
+   "three of a kind",
+   "three alike"
+  ],
+  "four_kind": [
+   "four of a kind",
+   "four of a kind",
+   "four alike"
+  ],
+  "small": [
+   "small straight",
+   "small straight",
+   "little straight"
+  ],
+  "large": [
+   "large straight",
+   "large straight",
+   "big straight"
+  ],
+  "house": [
+   "full house",
+   "full house",
+   "house"
+  ],
+  "chance": [
+   "chance",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "ones",
+   "the ones",
+   "aces"
+  ],
+  "2": [
+   "twos",
+   "the twos"
+  ],
+  "3": [
+   "threes",
+   "the threes"
+  ],
+  "4": [
+   "fours",
+   "the fours"
+  ],
+  "5": [
+   "fives",
+   "the fives"
+  ],
+  "6": [
+   "sixes",
+   "the sixes"
+  ]
+ },
+ "say": {
+  "intro": "Welcome to Yatzy!",
+  "welcome_back": "Welcome back to Yatzy.",
+  "bye": "The game is saved. Say play yatzy to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "nothing": "none of them",
+  "intro_rules": "We take turns: three rolls of five dice, and the turn goes on one of fifteen lines. Say roll, keep the dice you like - keep the fives - and say where it goes: on sixes, full house.",
+  "intro_real": "We take turns: you roll your own dice, three times at most, and tell me what you got - 3 3 5 6 1 - and then say where it goes: on sixes, full house. I roll mine on the screen.",
+  "i_start": "I begin.",
+  "your_turn": "Your turn - say roll.",
+  "your_turn_real": "Your turn - roll your dice and tell me what you got.",
+  "you_rolled": "You rolled {dice}.",
+  "roll_again": "Keep some and roll again (rolls left: {n}), or say where it goes.",
+  "last_roll": "That was the last roll - where does it go?",
+  "you_scored": "{score} on {cat}.",
+  "i_scored": "I put {score} on {cat}.",
+  "bonus_you": "That gives you the bonus of 50!",
+  "bonus_me": "That gives me the bonus of 50.",
+  "i_rolled": "I roll {dice}.",
+  "i_keep_roll": "I keep {dice} and roll again.",
+  "i_roll_all": "I roll them all again.",
+  "status": "You have {you} points, I have {me}.",
+  "open": "Still open: {cats}.",
+  "used": "{cat} is used already.",
+  "roll_first": "Roll first - say roll.",
+  "roll_first_real": "Roll first, and tell me what you got.",
+  "no_rolls": "No more rolls - say where it goes.",
+  "five_dice": "I heard {n} dice - tell me all five.",
+  "real_say": "Tell me the five dice you rolled, for example 3 3 5 6 1.",
+  "kept_all": "Then say where it goes.",
+  "keep_what": "Which ones? You have {dice}.",
+  "say_what": "Say roll, which dice to keep, or where it goes.",
+  "hint_keep": "I would keep {dice}.",
+  "hint_score": "I would put it on {cat} for {score}.",
+  "you_win": "{you} against {me} - you win! Well played! Say new game for another.",
+  "i_win": "{me} against {you} - I win. Good game! Say new game for another.",
+  "draw": "{you} each - it is a draw.",
+  "help": "Say roll. Keep dice by their numbers - keep 6 6 4 - or by name - keep the fives - and roll again. Say where it goes - on sixes, two pairs, chance. Ask what is left, the score, or for a hint.",
+  "help_real": "Roll your own dice and tell me what you got - 3 3 5 6 1. Roll again and tell me the five dice again. Say where it goes - on sixes, two pairs, chance. Ask what is left, the score, or for a hint."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your turn",
+  "rolls_left": "rolls left: {n}",
+  "bonus": "Bonus",
+  "total": "Total",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy with Emkay, by voice - the Scandinavian rules, fifteen lines. Say roll, keep the dice you like, and say where it goes - or roll your own dice and tell Emkay what you got. Emkay rolls its own on the screen and keeps both score sheets. Say \"play yatzy\".",
+  "examples": [
+   "play yatzy",
+   "roll",
+   "keep the fives",
+   "keep 6 6 4",
+   "on sixes",
+   "full house",
+   "what is left",
+   "play yatzy with real dice",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "points": "Points (you – Emkay)",
+  "dice_kind": "Dice"
+ },
+ "cp_dice": {
+  "label": "Your dice",
+  "screen": "On the screen",
+  "real": "Real dice - you tell Emkay"
+ }
+}

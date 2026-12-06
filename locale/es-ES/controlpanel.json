@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "La partida",
+ "yatzy.none": "No hay partida guardada – di juega para empezar una.",
+ "yatzy.playing": "La partida está en curso.",
+ "yatzy.play": "Jugar en el dispositivo",
+ "yatzy.started": "Empieza en el dispositivo.",
+ "yatzy.reset": "Empezar de nuevo",
+ "yatzy.was_reset": "La partida guardada se ha borrado.",
+ "yatzy.confirm_reset": "¿Borrar la partida guardada?",
+ "yatzy.stop": "Parar la partida",
+ "yatzy.settings": "Ajustes",
+ "yatzy.pictures": "Mostrar imágenes",
+ "yatzy.layout": "Orientación de la pantalla",
+ "yatzy.layout_auto": "Según la pantalla",
+ "yatzy.layout_portrait": "Vertical",
+ "yatzy.layout_landscape": "Horizontal",
+ "yatzy.points": "Puntos (tú – Emkay)",
+ "yatzy.dice_kind": "Dados",
+ "yatzy.intro": "Yatzy con Emkay con la voz - las reglas escandinavas, quince líneas. Di tira, guarda los dados que quieras, y di dónde va - o tira tus propios dados y dile a Emkay lo que has sacado. Emkay tira los suyos en la pantalla y lleva las dos hojas. Di \"juega al yatzy\".",
+ "yatzy.rules": "Reglas • Cinco dados, tres tiradas por turno. Después de una tirada, guarda los dados que quieras y vuelve a tirar el resto - o para. • Luego el turno va a una de tus 15 líneas - cada línea una vez. Si los dados no encajan, una línea recibe 0. • Unos a seises: la suma de esos dados. 63 o más arriba da un bonus de 50. • Un par, dos pares, trío y póker: la suma de esos dados. Escalera pequeña 1-5: 15. Escalera grande 2-6: 20. Full (tres y dos): la suma. Azar: los cinco. Yatzy (cinco iguales): 50. • Cuando las dos hojas están llenas, gana quien tenga más puntos. ¿Dados de verdad? Tira y dile a Emkay lo que has sacado: 3 3 5 6 1."
+}

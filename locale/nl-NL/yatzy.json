@@ -1,0 +1,313 @@
+{
+ "lang": "nl",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "dobbelen"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "emkay_first": [
+  "jij begint",
+  "begin jij maar",
+  "emkay begint"
+ ],
+ "real_dice": [
+  "met echte dobbelstenen",
+  "echte dobbelstenen",
+  "mijn eigen dobbelstenen"
+ ],
+ "screen_dice": [
+  "met dobbelstenen op het scherm",
+  "op het scherm",
+  "jij gooit voor mij"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen"
+ ],
+ "status_q": [
+  "stand",
+  "hoeveel punten",
+  "status",
+  "hoe sta ik ervoor"
+ ],
+ "open_q": [
+  "wat is er nog over",
+  "wat is nog open",
+  "wat mis ik nog",
+  "wat kan ik gebruiken"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat gooide je",
+  "wat deed je",
+  "wat schreef je op"
+ ],
+ "hint": [
+  "een tip",
+  "geef me een tip",
+  "help me",
+  "wat moet ik houden",
+  "wat moet ik doen",
+  "waar moet ik het opschrijven"
+ ],
+ "keep": [
+  "houd",
+  "hou",
+  "bewaar",
+  "laat liggen"
+ ],
+ "roll": [
+  "gooi",
+  "gooien",
+  "nog een keer",
+  "werp",
+  "dobbel"
+ ],
+ "all": [
+  "alle",
+  "allemaal",
+  "alles"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Vijf dobbelstenen, drie worpen per beurt. Na een worp houd je de stenen die je wilt en gooi je de rest opnieuw - of je stopt.",
+  "Dan komt de beurt op een van je 15 regels - elke regel één keer. Passen de stenen niet, dan krijgt een regel 0.",
+  "Enen tot zessen: de som van die stenen. 63 of meer bovenaan geeft een bonus van 50.",
+  "Eén paar, twee paar, drie en vier gelijke: de som van die stenen. Kleine straat 1-5: 15. Grote straat 2-6: 20. Full house (drie en twee): de som. Kans: alle vijf. Yatzy (vijf gelijke): 50.",
+  "Zijn beide briefjes vol, dan wint wie de meeste punten heeft. Echte dobbelstenen? Gooi en zeg Emkay wat je hebt: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Enen",
+  "twos": "Tweeën",
+  "threes": "Drieën",
+  "fours": "Vieren",
+  "fives": "Vijven",
+  "sixes": "Zessen",
+  "pair": "Eén paar",
+  "two_pairs": "Twee paar",
+  "three_kind": "Drie gelijke",
+  "four_kind": "Vier gelijke",
+  "small": "Kleine straat",
+  "large": "Grote straat",
+  "house": "Full house",
+  "chance": "Kans",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "enen",
+   "de enen"
+  ],
+  "twos": [
+   "tweeën",
+   "de tweeën",
+   "tweeen"
+  ],
+  "threes": [
+   "drieën",
+   "de drieën",
+   "drieen"
+  ],
+  "fours": [
+   "vieren",
+   "de vieren"
+  ],
+  "fives": [
+   "vijven",
+   "de vijven"
+  ],
+  "sixes": [
+   "zessen",
+   "de zessen"
+  ],
+  "pair": [
+   "eén paar",
+   "paar",
+   "een paar"
+  ],
+  "two_pairs": [
+   "twee paar",
+   "twee paren"
+  ],
+  "three_kind": [
+   "drie gelijke",
+   "drie dezelfde"
+  ],
+  "four_kind": [
+   "vier gelijke",
+   "vier dezelfde"
+  ],
+  "small": [
+   "kleine straat",
+   "kleine straat"
+  ],
+  "large": [
+   "grote straat",
+   "grote straat"
+  ],
+  "house": [
+   "full house",
+   "full house"
+  ],
+  "chance": [
+   "kans",
+   "kans",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "enen",
+   "de enen"
+  ],
+  "2": [
+   "tweeën",
+   "de tweeën",
+   "tweeen"
+  ],
+  "3": [
+   "drieën",
+   "de drieën",
+   "drieen"
+  ],
+  "4": [
+   "vieren",
+   "de vieren"
+  ],
+  "5": [
+   "vijven",
+   "de vijven"
+  ],
+  "6": [
+   "zessen",
+   "de zessen"
+  ]
+ },
+ "say": {
+  "intro": "Welkom bij Yatzy!",
+  "welcome_back": "Welkom terug bij Yatzy.",
+  "bye": "Het spel is bewaard. Zeg speel yatzy om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "nothing": "geen enkele",
+  "intro_rules": "We wisselen af: drie worpen met vijf dobbelstenen, en de beurt komt op een van vijftien regels. Zeg gooi, houd de stenen die je wilt - houd de vijven - en zeg waar het komt: op zessen, full house.",
+  "intro_real": "We wisselen af: jij gooit met je eigen dobbelstenen, hooguit drie keer, en zegt wat je hebt - 3 3 5 6 1 - en dan waar het komt: op zessen, full house. Ik gooi de mijne op het scherm.",
+  "i_start": "Ik begin.",
+  "your_turn": "Jouw beurt - zeg gooi.",
+  "your_turn_real": "Jouw beurt - gooi met je dobbelstenen en zeg wat je hebt.",
+  "you_rolled": "Je gooide {dice}.",
+  "roll_again": "Houd er een paar en gooi opnieuw (worpen over: {n}), of zeg waar het komt.",
+  "last_roll": "Dat was de laatste worp - waar komt het?",
+  "you_scored": "{score} op {cat}.",
+  "i_scored": "Ik schrijf {score} op {cat}.",
+  "bonus_you": "Daarmee krijg je de bonus van 50!",
+  "bonus_me": "Daarmee krijg ik de bonus van 50.",
+  "i_rolled": "Ik gooi {dice}.",
+  "i_keep_roll": "Ik houd {dice} en gooi opnieuw.",
+  "i_roll_all": "Ik gooi ze allemaal opnieuw.",
+  "status": "Jij hebt {you} punten, ik heb er {me}.",
+  "open": "Nog open: {cats}.",
+  "used": "{cat} is al gebruikt.",
+  "roll_first": "Eerst gooien - zeg gooi.",
+  "roll_first_real": "Eerst gooien, en zeg me wat je hebt.",
+  "no_rolls": "Geen worpen meer - zeg waar het komt.",
+  "five_dice": "Ik hoorde {n} stenen - zeg ze alle vijf.",
+  "real_say": "Zeg de vijf stenen die je gooide, bijvoorbeeld 3 3 5 6 1.",
+  "kept_all": "Zeg dan waar het komt.",
+  "keep_what": "Welke? Je hebt {dice}.",
+  "say_what": "Zeg gooi, welke stenen je houdt, of waar het komt.",
+  "hint_keep": "Ik zou {dice} houden.",
+  "hint_score": "Ik zou het op {cat} zetten, voor {score}.",
+  "you_win": "{you} tegen {me} - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "i_win": "{me} tegen {you} - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "draw": "{you} elk - gelijkspel.",
+  "help": "Zeg gooi. Houd stenen met hun getal - houd 6 6 4 - of met hun naam - houd de vijven - en gooi opnieuw. Zeg waar het komt - op zessen, twee paar, kans. Vraag wat er nog open is, de stand, of om een tip.",
+  "help_real": "Gooi met je eigen dobbelstenen en zeg wat je hebt - 3 3 5 6 1. Gooi opnieuw en zeg de vijf stenen weer. Zeg waar het komt - op zessen, twee paar, kans. Vraag wat er nog open is, de stand, of om een tip."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw beurt",
+  "rolls_left": "worpen over: {n}",
+  "bonus": "Bonus",
+  "total": "Totaal",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Gelijkspel"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy met Emkay met je stem - de Scandinavische regels, vijftien regels. Zeg gooi, houd de stenen die je wilt, en zeg waar het komt - of gooi met je eigen dobbelstenen en zeg Emkay wat je hebt. Emkay gooit op het scherm en houdt beide briefjes bij. Zeg \"speel yatzy\".",
+  "examples": [
+   "speel yatzy",
+   "gooi",
+   "houd de vijven",
+   "houd 6 6 4",
+   "op zessen",
+   "full house",
+   "wat is er nog over",
+   "speel yatzy met echte dobbelstenen",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "points": "Punten (jij – Emkay)",
+  "dice_kind": "Dobbelstenen"
+ },
+ "cp_dice": {
+  "label": "Jouw dobbelstenen",
+  "screen": "Op het scherm",
+  "real": "Echte dobbelstenen - je zegt het tegen Emkay"
+ }
+}

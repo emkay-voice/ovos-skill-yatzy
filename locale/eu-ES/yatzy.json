@@ -1,0 +1,301 @@
+{
+ "lang": "eu",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "dadoak",
+  "yatzy partida bat"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "emkay_first": [
+  "zu hasi",
+  "hasi zu",
+  "emkay hasten da"
+ ],
+ "real_dice": [
+  "benetako dadoekin",
+  "benetako dadoak",
+  "nire dadoak"
+ ],
+ "screen_dice": [
+  "pantailako dadoekin",
+  "pantailan",
+  "bota zuk niregatik"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut"
+ ],
+ "status_q": [
+  "markagailua",
+  "zenbat puntu",
+  "egoera",
+  "nola noa"
+ ],
+ "open_q": [
+  "zer geratzen da",
+  "zein lerro geratzen dira",
+  "zer dago libre",
+  "zer erabil dezaket"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer atera duzu",
+  "zer egin duzu",
+  "zer idatzi duzu"
+ ],
+ "hint": [
+  "aholku bat",
+  "eman aholku bat",
+  "lagundu",
+  "zer gorde",
+  "zer egin",
+  "non idatzi"
+ ],
+ "keep": [
+  "gorde",
+  "gordetzen dut",
+  "mantendu"
+ ],
+ "roll": [
+  "bota",
+  "botatu",
+  "berriro",
+  "jaurti",
+  "bota dadoak"
+ ],
+ "all": [
+  "denak",
+  "dena",
+  "dado guztiak"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Bost dado, hiru jaurtiketa txandako. Jaurtiketa baten ondoren, gorde nahi dituzun dadoak eta bota gainerakoak berriro - edo gelditu.",
+  "Gero txanda zure 15 lerroetako batean idazten da - lerro bakoitza behin. Dadoak ez badatoz, lerro batek 0 jasotzen du.",
+  "Batekoak seikoetaraino: dado horien batura. Goiko seietan 63 edo gehiago lortzeak 50eko bonusa ematen du.",
+  "Bikote bat, bi bikote, hiruko eta lauko: dado horien batura. Eskailera txikia 1-5: 15. Eskailera handia 2-6: 20. Full (hiru eta bi): batura. Zoria: bostak. Yatzy (bost berdin): 50.",
+  "Bi orriak beteta daudenean, puntu gehien dituenak irabazten du. Benetako dadoak? Bota eta esan Emkayri zer atera duzun: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Batekoak",
+  "twos": "Bikoak",
+  "threes": "Hirukoak",
+  "fours": "Laukoak",
+  "fives": "Bostekoak",
+  "sixes": "Seikoak",
+  "pair": "Bikote bat",
+  "two_pairs": "Bi bikote",
+  "three_kind": "Hiruko",
+  "four_kind": "Lauko",
+  "small": "Eskailera txikia",
+  "large": "Eskailera handia",
+  "house": "Full",
+  "chance": "Zoria",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "batekoak",
+   "batekoetan"
+  ],
+  "twos": [
+   "bikoak",
+   "bikoetan"
+  ],
+  "threes": [
+   "hirukoak",
+   "hirukoetan"
+  ],
+  "fours": [
+   "laukoak",
+   "laukoetan"
+  ],
+  "fives": [
+   "bostekoak",
+   "bostekoetan"
+  ],
+  "sixes": [
+   "seikoak",
+   "seikoetan"
+  ],
+  "pair": [
+   "bikote bat",
+   "bikotea"
+  ],
+  "two_pairs": [
+   "bi bikote",
+   "bi bikoteak"
+  ],
+  "three_kind": [
+   "hiruko",
+   "hiru berdin"
+  ],
+  "four_kind": [
+   "lauko",
+   "lau berdin"
+  ],
+  "small": [
+   "eskailera txikia",
+   "eskailera txikian"
+  ],
+  "large": [
+   "eskailera handia",
+   "eskailera handian"
+  ],
+  "house": [
+   "full",
+   "full house"
+  ],
+  "chance": [
+   "zoria",
+   "zorian",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "batekoak"
+  ],
+  "2": [
+   "bikoak"
+  ],
+  "3": [
+   "hirukoak"
+  ],
+  "4": [
+   "laukoak"
+  ],
+  "5": [
+   "bostekoak"
+  ],
+  "6": [
+   "seikoak"
+  ]
+ },
+ "say": {
+  "intro": "Ongi etorri Yatzyra!",
+  "welcome_back": "Ongi etorri berriro Yatzyra.",
+  "bye": "Jokoa gordeta dago. Esan jokatu yatzy jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "nothing": "bat ere ez",
+  "intro_rules": "Txandaka jokatzen dugu: hiru jaurtiketa bost dadorekin, eta txanda hamabost lerroetako batera doa. Esan bota, gorde nahi dituzun dadoak - gorde bostekoak - eta esan non doan: seikoetan, full.",
+  "intro_real": "Txandaka jokatzen dugu: zure dadoak botatzen dituzu, gehienez hiru aldiz, eta esaten didazu zer atera duzun - 3 3 5 6 1 - eta gero non doan: seikoetan, full. Nik nireak pantailan botatzen ditut.",
+  "i_start": "Ni hasten naiz.",
+  "your_turn": "Zure txanda - esan bota.",
+  "your_turn_real": "Zure txanda - bota zure dadoak eta esan zer atera duzun.",
+  "you_rolled": "Hau atera duzu: {dice}.",
+  "roll_again": "Gorde batzuk eta bota berriro (geratzen diren jaurtiketak: {n}), edo esan non doan.",
+  "last_roll": "Hori izan da azken jaurtiketa - non doa?",
+  "you_scored": "{score} {cat} lerroan.",
+  "i_scored": "{score} idazten dut {cat} lerroan.",
+  "bonus_you": "Horrekin 50eko bonusa lortzen duzu!",
+  "bonus_me": "Horrekin 50eko bonusa lortzen dut.",
+  "i_rolled": "Botatzen dut: {dice}.",
+  "i_keep_roll": "{dice} gordetzen ditut eta berriro botatzen dut.",
+  "i_roll_all": "Denak berriro botatzen ditut.",
+  "status": "Zuk {you} puntu dituzu, nik {me}.",
+  "open": "Libre: {cats}.",
+  "used": "{cat} erabilita dago.",
+  "roll_first": "Bota lehenik - esan bota.",
+  "roll_first_real": "Bota lehenik, eta esan zer atera duzun.",
+  "no_rolls": "Ez dago jaurtiketarik - esan non doan.",
+  "five_dice": "{n} dado entzun ditut - esan bostak.",
+  "real_say": "Esan atera dituzun bost dadoak, adibidez 3 3 5 6 1.",
+  "kept_all": "Orduan esan non doan.",
+  "keep_what": "Zeintzuk? Hauek dituzu: {dice}.",
+  "say_what": "Esan bota, zein dado gordetzen dituzun, edo non doan.",
+  "hint_keep": "Nik {dice} gordeko nituzke.",
+  "hint_score": "Nik {cat} lerroan idatziko nuke, {score} puntu.",
+  "you_win": "{you} - {me} - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "i_win": "{me} - {you} - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "draw": "{you} - {you} - berdinketa.",
+  "help": "Esan bota. Gorde dadoak zenbakiz - gorde 6 6 4 - edo izenez - gorde bostekoak - eta bota berriro. Esan non doan - seikoetan, bi bikote, zoria. Galdetu zer geratzen den, markagailua, edo eskatu aholku bat.",
+  "help_real": "Bota zure dadoak eta esan zer atera duzun - 3 3 5 6 1. Bota berriro eta esan bost dadoak berriro. Esan non doan - seikoetan, bi bikote, zoria. Galdetu zer geratzen den, markagailua, edo eskatu aholku bat."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "rolls_left": "jaurtiketak: {n}",
+  "bonus": "Bonusa",
+  "total": "Guztira",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy Emkayrekin ahotsez - arau eskandinaviarrak, hamabost lerro. Esan bota, gorde nahi dituzun dadoak, eta esan non doan - edo bota zure dadoak eta esan Emkayri zer atera duzun. Emkayk bereak pantailan botatzen ditu eta bi orriak eramaten ditu. Esan \"jokatu yatzy\".",
+  "examples": [
+   "jokatu yatzy",
+   "bota",
+   "gorde bostekoak",
+   "gorde 6 6 4",
+   "seikoetan",
+   "full",
+   "zer geratzen da",
+   "jokatu yatzy benetako dadoekin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "points": "Puntuak (zu – Emkay)",
+  "dice_kind": "Dadoak"
+ },
+ "cp_dice": {
+  "label": "Zure dadoak",
+  "screen": "Pantailan",
+  "real": "Benetako dadoak - Emkayri esaten diozu"
+ }
+}

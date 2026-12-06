@@ -1,0 +1,310 @@
+{
+ "lang": "ca",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "els daus",
+  "una partida de yatzy"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "emkay_first": [
+  "comences tu",
+  "comença tu",
+  "emkay comença"
+ ],
+ "real_dice": [
+  "amb daus de veritat",
+  "daus de veritat",
+  "els meus daus"
+ ],
+ "screen_dice": [
+  "amb els daus a la pantalla",
+  "a la pantalla",
+  "tira tu per mi"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de dir"
+ ],
+ "status_q": [
+  "marcador",
+  "quants punts",
+  "estat",
+  "com vaig"
+ ],
+ "open_q": [
+  "què queda",
+  "quines línies queden",
+  "què està lliure",
+  "què puc fer servir"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has tret",
+  "què has fet",
+  "què has apuntat"
+ ],
+ "hint": [
+  "una pista",
+  "dona'm una pista",
+  "ajuda'm",
+  "què em quedo",
+  "què faig",
+  "on ho apunto"
+ ],
+ "keep": [
+  "guarda",
+  "em quedo",
+  "quedat",
+  "guardo"
+ ],
+ "roll": [
+  "tira",
+  "tirar",
+  "una altra vegada",
+  "llança",
+  "tira els daus"
+ ],
+ "all": [
+  "tots",
+  "tot",
+  "tots els daus"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Cinc daus, tres tirades per torn. Després d'una tirada, guarda els daus que vulguis i torna a tirar la resta - o para.",
+  "Després el torn va a una de les teves 15 línies - cada línia una vegada. Si els daus no encaixen, una línia rep 0.",
+  "Uns a sisos: la suma d'aquests daus. 63 o més a dalt donen un bonus de 50.",
+  "Una parella, dues parelles, trio i pòquer: la suma d'aquests daus. Escala petita 1-5: 15. Escala gran 2-6: 20. Full (tres i dos): la suma. Atzar: els cinc. Yatzy (cinc iguals): 50.",
+  "Quan els dos fulls són plens, guanya qui té més punts. Daus de veritat? Tira i digues a l'Emkay què has tret: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Uns",
+  "twos": "Dosos",
+  "threes": "Tresos",
+  "fours": "Quatres",
+  "fives": "Cincs",
+  "sixes": "Sisos",
+  "pair": "Una parella",
+  "two_pairs": "Dues parelles",
+  "three_kind": "Trio",
+  "four_kind": "Pòquer",
+  "small": "Escala petita",
+  "large": "Escala gran",
+  "house": "Full",
+  "chance": "Atzar",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "uns",
+   "els uns"
+  ],
+  "twos": [
+   "dosos",
+   "els dosos"
+  ],
+  "threes": [
+   "tresos",
+   "els tresos"
+  ],
+  "fours": [
+   "quatres",
+   "els quatres"
+  ],
+  "fives": [
+   "cincs",
+   "els cincs"
+  ],
+  "sixes": [
+   "sisos",
+   "els sisos"
+  ],
+  "pair": [
+   "una parella",
+   "parella"
+  ],
+  "two_pairs": [
+   "dues parelles",
+   "dues parelles"
+  ],
+  "three_kind": [
+   "trio",
+   "tres iguals"
+  ],
+  "four_kind": [
+   "pòquer",
+   "poquer",
+   "quatre iguals"
+  ],
+  "small": [
+   "escala petita",
+   "escala curta"
+  ],
+  "large": [
+   "escala gran",
+   "escala llarga"
+  ],
+  "house": [
+   "full",
+   "full house"
+  ],
+  "chance": [
+   "atzar",
+   "atzar",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "uns",
+   "els uns"
+  ],
+  "2": [
+   "dosos",
+   "els dosos"
+  ],
+  "3": [
+   "tresos",
+   "els tresos"
+  ],
+  "4": [
+   "quatres",
+   "els quatres"
+  ],
+  "5": [
+   "cincs",
+   "els cincs"
+  ],
+  "6": [
+   "sisos",
+   "els sisos"
+  ]
+ },
+ "say": {
+  "intro": "Benvingut al Yatzy!",
+  "welcome_back": "Benvingut de nou al Yatzy.",
+  "bye": "La partida està desada. Digues juga a yatzy per continuar.",
+  "list": "{items} i {last}",
+  "none": "cap",
+  "nothing": "cap",
+  "intro_rules": "Juguem per torns: tres tirades de cinc daus, i el torn va a una de quinze línies. Digues tira, guarda els daus que vulguis - guarda els cincs - i digues on va: a sisos, full.",
+  "intro_real": "Juguem per torns: tires els teus propis daus, tres vegades com a molt, i em dius què has tret - 3 3 5 6 1 - i després on va: a sisos, full. Jo tiro els meus a la pantalla.",
+  "i_start": "Començo jo.",
+  "your_turn": "Et toca - digues tira.",
+  "your_turn_real": "Et toca - tira els teus daus i digues-me què has tret.",
+  "you_rolled": "Has tret {dice}.",
+  "roll_again": "Guarda'n alguns i torna a tirar (tirades restants: {n}), o digues on va.",
+  "last_roll": "Era l'última tirada - on va?",
+  "you_scored": "{score} a {cat}.",
+  "i_scored": "Apunto {score} a {cat}.",
+  "bonus_you": "Amb això tens el bonus de 50!",
+  "bonus_me": "Amb això tinc el bonus de 50.",
+  "i_rolled": "Tiro: {dice}.",
+  "i_keep_roll": "Guardo {dice} i torno a tirar.",
+  "i_roll_all": "Torno a tirar-los tots.",
+  "status": "Tu tens {you} punts, jo en tinc {me}.",
+  "open": "Queden: {cats}.",
+  "used": "{cat} ja està feta servir.",
+  "roll_first": "Tira primer - digues tira.",
+  "roll_first_real": "Tira primer, i digues-me què has tret.",
+  "no_rolls": "No queden tirades - digues on va.",
+  "five_dice": "He sentit {n} daus - digues-me els cinc.",
+  "real_say": "Digues-me els cinc daus que has tret, per exemple 3 3 5 6 1.",
+  "kept_all": "Doncs digues on va.",
+  "keep_what": "Quins? Tens {dice}.",
+  "say_what": "Digues tira, quins daus guardes, o on va.",
+  "hint_keep": "Jo guardaria {dice}.",
+  "hint_score": "Jo ho apuntaria a {cat} per {score}.",
+  "you_win": "{you} a {me} - guanyes tu! Ben jugat! Digues joc nou per una altra.",
+  "i_win": "{me} a {you} - guanyo jo. Bona partida! Digues joc nou per una altra.",
+  "draw": "{you} a {you} - és empat.",
+  "help": "Digues tira. Guarda daus pel número - guarda 6 6 4 - o pel nom - guarda els cincs - i torna a tirar. Digues on va - a sisos, dues parelles, atzar. Pregunta què queda, el marcador, o demana una pista.",
+  "help_real": "Tira els teus propis daus i digues què has tret - 3 3 5 6 1. Torna a tirar i digues-me els cinc daus un altre cop. Digues on va - a sisos, dues parelles, atzar. Pregunta què queda, el marcador, o demana una pista."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Et toca",
+  "rolls_left": "tirades restants: {n}",
+  "bonus": "Bonus",
+  "total": "Total",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Empat"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy amb l'Emkay amb la veu - les regles escandinaves, quinze línies. Digues tira, guarda els daus que vulguis, i digues on va - o tira els teus propis daus i digues a l'Emkay què has tret. L'Emkay tira els seus a la pantalla i porta els dos fulls. Digues \"juga a yatzy\".",
+  "examples": [
+   "juga a yatzy",
+   "tira",
+   "guarda els cincs",
+   "guarda 6 6 4",
+   "a sisos",
+   "full",
+   "què queda",
+   "juga a yatzy amb daus de veritat",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "points": "Punts (tu – Emkay)",
+  "dice_kind": "Daus"
+ },
+ "cp_dice": {
+  "label": "Els teus daus",
+  "screen": "A la pantalla",
+  "real": "Daus de veritat - ho dius a l'Emkay"
+ }
+}

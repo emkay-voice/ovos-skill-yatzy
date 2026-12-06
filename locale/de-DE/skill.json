@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy mit Emkay per Stimme - die skandinavischen Regeln, fünfzehn Zeilen. Sag würfeln, behalte die Würfel, die du willst, und sag, wohin es kommt - oder würfle mit deinen eigenen Würfeln und sag Emkay, was du hast. Emkay würfelt auf dem Bildschirm und führt beide Blöcke. Sag \"spiele Yatzy\".",
+  "examples": [
+    "spiele Yatzy",
+    "würfeln",
+    "behalte die Fünfer",
+    "behalte 6 6 4",
+    "auf Sechser",
+    "Full House",
+    "was ist noch frei",
+    "spiele Yatzy mit echten Würfeln",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

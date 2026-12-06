@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy med Emkay med rösten - de skandinaviska reglerna, femton rader. Säg slå, spara de tärningar du vill, och säg var det ska - eller slå med dina egna tärningar och säg till Emkay vad du fick. Emkay slår sina på skärmen och håller koll på båda protokollen. Säg \"spela yatzy\".",
+  "examples": [
+    "spela yatzy",
+    "slå",
+    "spara femmorna",
+    "spara 6 6 4",
+    "på sexor",
+    "kåk",
+    "vad är kvar",
+    "spela yatzy med riktiga tärningar",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

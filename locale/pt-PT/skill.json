@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy com a Emkay pela voz - as regras escandinavas, quinze linhas. Diz lança, guarda os dados que quiseres, e diz onde vai - ou lança os teus próprios dados e diz à Emkay o que tiraste. A Emkay lança os dela no ecrã e trata das duas folhas. Diz \"jogar yatzy\".",
+  "examples": [
+    "jogar yatzy",
+    "lança",
+    "guarda os cincos",
+    "guarda 6 6 4",
+    "nos seis",
+    "full house",
+    "o que falta",
+    "jogar yatzy com dados a sério",
+    "mostra as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

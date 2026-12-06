@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy med Emkay med stemmen - de skandinaviske reglene, femten rader. Si kast, behold de terningene du vil, og si hvor det skal - eller kast med dine egne terninger og si til Emkay hva du fikk. Emkay kaster sine på skjermen og holder styr på begge lappene. Si \"spill yatzy\".",
+  "examples": [
+    "spill yatzy",
+    "kast",
+    "behold femmerne",
+    "behold 6 6 4",
+    "på seksere",
+    "hus",
+    "hva er igjen",
+    "spill yatzy med ekte terninger",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

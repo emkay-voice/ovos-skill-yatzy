@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy met Emkay met je stem - de Scandinavische regels, vijftien regels. Zeg gooi, houd de stenen die je wilt, en zeg waar het komt - of gooi met je eigen dobbelstenen en zeg Emkay wat je hebt. Emkay gooit op het scherm en houdt beide briefjes bij. Zeg \"speel yatzy\".",
+  "examples": [
+    "speel yatzy",
+    "gooi",
+    "houd de vijven",
+    "houd 6 6 4",
+    "op zessen",
+    "full house",
+    "wat is er nog over",
+    "speel yatzy met echte dobbelstenen",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

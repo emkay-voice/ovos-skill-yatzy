@@ -1,0 +1,326 @@
+{
+ "lang": "da",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "et spil yatzy",
+  "terninger"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "nemt",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "hård"
+  ]
+ },
+ "emkay_first": [
+  "du starter",
+  "du begynder",
+  "emkay starter"
+ ],
+ "real_dice": [
+  "med rigtige terninger",
+  "rigtige terninger",
+  "mine egne terninger",
+  "med mine terninger"
+ ],
+ "screen_dice": [
+  "med terninger på skærmen",
+  "på skærmen",
+  "du slår for mig"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg sige"
+ ],
+ "status_q": [
+  "stillingen",
+  "hvor mange point",
+  "status",
+  "hvordan går det"
+ ],
+ "open_q": [
+  "hvad er tilbage",
+  "hvilke er tilbage",
+  "hvad mangler jeg",
+  "hvad kan jeg bruge"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad fik du",
+  "hvad gjorde du",
+  "hvad scorede du"
+ ],
+ "hint": [
+  "et tip",
+  "giv mig et tip",
+  "hjælp mig",
+  "hvad skal jeg beholde",
+  "hvad skal jeg gøre",
+  "hvor skal jeg skrive det"
+ ],
+ "keep": [
+  "behold",
+  "beholder",
+  "gem",
+  "spar"
+ ],
+ "roll": [
+  "slå",
+  "slå igen",
+  "kast",
+  "rul",
+  "slå med terningerne",
+  "igen"
+ ],
+ "all": [
+  "alle",
+  "dem alle",
+  "det hele"
+ ],
+ "quit": [
+  "stop med at spille",
+  "stop spillet",
+  "jeg vil stoppe",
+  "sæt spillet på pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "fra begyndelsen",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Fem terninger, tre slag om turen. Efter et slag beholder du dem, du vil, og slår med resten igen - eller stopper.",
+  "Så skrives turen på en af dine 15 linjer - hver linje én gang. Passer terningerne ikke, får en linje 0.",
+  "Enere til seksere: summen af de terninger. 63 eller mere i de seks øverste giver en bonus på 50.",
+  "Et par, to par, tre ens og fire ens: summen af de terninger. Lille straight 1-5: 15. Stor straight 2-6: 20. Fuldt hus (tre og to): summen. Chance: alle fem. Yatzy (fem ens): 50.",
+  "Når begge sedler er fulde, vinder flest point. Rigtige terninger? Slå og sig til Emkay, hvad du fik: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Enere",
+  "twos": "Toere",
+  "threes": "Treere",
+  "fours": "Firere",
+  "fives": "Femmere",
+  "sixes": "Seksere",
+  "pair": "Et par",
+  "two_pairs": "To par",
+  "three_kind": "Tre ens",
+  "four_kind": "Fire ens",
+  "small": "Lille straight",
+  "large": "Stor straight",
+  "house": "Fuldt hus",
+  "chance": "Chance",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "enere",
+   "enerne",
+   "på enere"
+  ],
+  "twos": [
+   "toere",
+   "toerne"
+  ],
+  "threes": [
+   "treere",
+   "treerne"
+  ],
+  "fours": [
+   "firere",
+   "firerne"
+  ],
+  "fives": [
+   "femmere",
+   "femmerne"
+  ],
+  "sixes": [
+   "seksere",
+   "sekserne"
+  ],
+  "pair": [
+   "et par",
+   "par",
+   "et par"
+  ],
+  "two_pairs": [
+   "to par",
+   "to par"
+  ],
+  "three_kind": [
+   "tre ens",
+   "tre ens",
+   "tre af en slags"
+  ],
+  "four_kind": [
+   "fire ens",
+   "fire ens",
+   "fire af en slags"
+  ],
+  "small": [
+   "lille straight",
+   "lille straight",
+   "lille"
+  ],
+  "large": [
+   "stor straight",
+   "stor straight",
+   "store straight"
+  ],
+  "house": [
+   "fuldt hus",
+   "fuldt hus",
+   "hus"
+  ],
+  "chance": [
+   "chance",
+   "chance",
+   "chancen"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "enere",
+   "enerne",
+   "eneren"
+  ],
+  "2": [
+   "toere",
+   "toerne",
+   "toeren"
+  ],
+  "3": [
+   "treere",
+   "treerne",
+   "treeren"
+  ],
+  "4": [
+   "firere",
+   "firerne",
+   "fireren"
+  ],
+  "5": [
+   "femmere",
+   "femmerne",
+   "femmeren"
+  ],
+  "6": [
+   "seksere",
+   "sekserne",
+   "sekseren"
+  ]
+ },
+ "say": {
+  "intro": "Velkommen til Yatzy!",
+  "welcome_back": "Velkommen tilbage til Yatzy.",
+  "bye": "Spillet er gemt. Sig spil yatzy for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "nothing": "ingen af dem",
+  "intro_rules": "Vi skiftes: tre slag med fem terninger, og turen skrives på en af femten linjer. Sig slå, behold dem du vil - behold femmerne - og sig hvor det skal skrives: på seksere, fuldt hus.",
+  "intro_real": "Vi skiftes: du slår med dine egne terninger, højst tre gange, og siger hvad du fik - 3 3 5 6 1 - og så hvor det skal skrives: på seksere, fuldt hus. Jeg slår mine på skærmen.",
+  "i_start": "Jeg begynder.",
+  "your_turn": "Din tur - sig slå.",
+  "your_turn_real": "Din tur - slå med dine terninger og sig, hvad du fik.",
+  "you_rolled": "Du slog {dice}.",
+  "roll_again": "Behold nogle og slå igen ({n} slag tilbage), eller sig hvor det skal skrives.",
+  "last_roll": "Det var sidste slag - hvor skal det skrives?",
+  "you_scored": "{score} på {cat}.",
+  "i_scored": "Jeg skriver {score} på {cat}.",
+  "bonus_you": "Så får du bonussen på 50!",
+  "bonus_me": "Så får jeg bonussen på 50.",
+  "i_rolled": "Jeg slår {dice}.",
+  "i_keep_roll": "Jeg beholder {dice} og slår igen.",
+  "i_roll_all": "Jeg slår med dem alle igen.",
+  "status": "Du har {you} point, jeg har {me}.",
+  "open": "Tilbage: {cats}.",
+  "used": "{cat} er allerede brugt.",
+  "roll_first": "Slå først - sig slå.",
+  "roll_first_real": "Slå først, og sig hvad du fik.",
+  "no_rolls": "Ikke flere slag - sig hvor det skal skrives.",
+  "five_dice": "Jeg hørte {n} terninger - sig alle fem.",
+  "real_say": "Sig de fem terninger, du slog, for eksempel 3 3 5 6 1.",
+  "kept_all": "Så sig hvor det skal skrives.",
+  "keep_what": "Hvilke? Du har {dice}.",
+  "say_what": "Sig slå, hvilke terninger du beholder, eller hvor det skal skrives.",
+  "hint_keep": "Jeg ville beholde {dice}.",
+  "hint_score": "Jeg ville skrive det på {cat} til {score}.",
+  "you_win": "{you} mod {me} - du vinder! Godt spillet! Sig nyt spil for et til.",
+  "i_win": "{me} mod {you} - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "draw": "{you} hver - det er uafgjort.",
+  "help": "Sig slå. Behold terninger med tallene - behold 6 6 4 - eller med navnet - behold femmerne - og slå igen. Sig hvor det skal skrives - på seksere, to par, chance. Spørg hvad der er tilbage, stillingen, eller om et tip.",
+  "help_real": "Slå med dine egne terninger og sig hvad du fik - 3 3 5 6 1. Slå igen og sig de fem terninger igen. Sig hvor det skal skrives - på seksere, to par, chance. Spørg hvad der er tilbage, stillingen, eller om et tip."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "rolls_left": "{n} slag tilbage",
+  "bonus": "Bonus",
+  "total": "I alt",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy med Emkay med stemmen - de skandinaviske regler, femten linjer. Sig slå, behold dem du vil, og sig hvor det skal skrives - eller slå med dine egne terninger og sig til Emkay, hvad du fik. Emkay slår sine på skærmen og holder styr på begge sedler. Sig \"spil yatzy\".",
+  "examples": [
+   "spil yatzy",
+   "slå",
+   "behold femmerne",
+   "behold 6 6 4",
+   "på seksere",
+   "fuldt hus",
+   "hvad er tilbage",
+   "spil yatzy med rigtige terninger",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "points": "Point (dig – Emkay)",
+  "dice_kind": "Terninger"
+ },
+ "cp_dice": {
+  "label": "Dine terninger",
+  "screen": "På skærmen",
+  "real": "Rigtige terninger - du siger til Emkay"
+ }
+}

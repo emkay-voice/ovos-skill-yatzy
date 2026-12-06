@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "The game",
+ "yatzy.none": "No saved game – say play to start one.",
+ "yatzy.playing": "The game is on now.",
+ "yatzy.play": "Play on the device",
+ "yatzy.started": "It starts on the device.",
+ "yatzy.reset": "Start over",
+ "yatzy.was_reset": "The saved game is gone.",
+ "yatzy.confirm_reset": "Throw away the saved game?",
+ "yatzy.stop": "Stop the game",
+ "yatzy.settings": "Settings",
+ "yatzy.pictures": "Show pictures",
+ "yatzy.layout": "Screen layout",
+ "yatzy.layout_auto": "As the screen stands",
+ "yatzy.layout_portrait": "Portrait",
+ "yatzy.layout_landscape": "Landscape",
+ "yatzy.points": "Points (you – Emkay)",
+ "yatzy.dice_kind": "Dice",
+ "yatzy.intro": "Yatzy with Emkay, by voice - the Scandinavian rules, fifteen lines. Say roll, keep the dice you like, and say where it goes - or roll your own dice and tell Emkay what you got. Emkay rolls its own on the screen and keeps both score sheets. Say \"play yatzy\".",
+ "yatzy.rules": "Rules • Five dice, three rolls a turn. After a roll, keep the dice you like and roll the rest again - or stop. • Then put the turn on one of your 15 lines - each line once. If the dice do not fit, a line gets 0. • Ones to sixes: the sum of those dice. 63 or more in the top six gives a bonus of 50. • One pair, two pairs, three and four of a kind: the sum of those dice. Small straight 1-5: 15. Large straight 2-6: 20. Full house (three and two): the sum. Chance: all five. Yatzy (five the same): 50. • When both sheets are full, the most points wins. Real dice? Roll and tell Emkay what you got: 3 3 5 6 1."
+}

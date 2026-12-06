@@ -1,0 +1,300 @@
+{
+ "lang": "it",
+ "title": "Yatzy",
+ "names": [
+  "yatzy",
+  "i dadi",
+  "una partita a yatzy"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "emkay_first": [
+  "comincia tu",
+  "inizia tu",
+  "emkay comincia"
+ ],
+ "real_dice": [
+  "con dadi veri",
+  "dadi veri",
+  "i miei dadi"
+ ],
+ "screen_dice": [
+  "con i dadi sullo schermo",
+  "sullo schermo",
+  "tira tu per me"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire"
+ ],
+ "status_q": [
+  "punteggio",
+  "quanti punti",
+  "stato",
+  "come sto andando"
+ ],
+ "open_q": [
+  "cosa resta",
+  "quali righe restano",
+  "cosa è libero",
+  "cosa posso usare"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "cosa hai tirato",
+  "cosa hai segnato"
+ ],
+ "hint": [
+  "un suggerimento",
+  "dammi un suggerimento",
+  "aiutami",
+  "cosa tengo",
+  "cosa faccio",
+  "dove lo segno"
+ ],
+ "keep": [
+  "tieni",
+  "tengo",
+  "tenere",
+  "conserva"
+ ],
+ "roll": [
+  "tira",
+  "tirare",
+  "ancora",
+  "lancia",
+  "tira i dadi"
+ ],
+ "all": [
+  "tutti",
+  "tutto",
+  "tutti i dadi"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Cinque dadi, tre tiri a turno. Dopo un tiro tieni i dadi che vuoi e ritira gli altri - o ti fermi.",
+  "Poi il turno va su una delle tue 15 righe - ogni riga una volta. Se i dadi non vanno bene, una riga prende 0.",
+  "Dagli uno ai sei: la somma di quei dadi. 63 o più in alto danno un bonus di 50.",
+  "Coppia, doppia coppia, tris e poker: la somma di quei dadi. Scala piccola 1-5: 15. Scala grande 2-6: 20. Full (tre e due): la somma. Chance: tutti e cinque. Yatzy (cinque uguali): 50.",
+  "Quando i due fogli sono pieni, vince chi ha più punti. Dadi veri? Tira e di' a Emkay cosa hai fatto: 3 3 5 6 1."
+ ],
+ "cats": {
+  "ones": "Uno",
+  "twos": "Due",
+  "threes": "Tre",
+  "fours": "Quattro",
+  "fives": "Cinque",
+  "sixes": "Sei",
+  "pair": "Coppia",
+  "two_pairs": "Doppia coppia",
+  "three_kind": "Tris",
+  "four_kind": "Poker",
+  "small": "Scala piccola",
+  "large": "Scala grande",
+  "house": "Full",
+  "chance": "Chance",
+  "yatzy": "Yatzy"
+ },
+ "cat_words": {
+  "ones": [
+   "uno",
+   "gli uno"
+  ],
+  "twos": [
+   "due",
+   "i due"
+  ],
+  "threes": [
+   "tre",
+   "i tre"
+  ],
+  "fours": [
+   "quattro",
+   "i quattro"
+  ],
+  "fives": [
+   "cinque",
+   "i cinque"
+  ],
+  "sixes": [
+   "sei",
+   "i sei"
+  ],
+  "pair": [
+   "coppia",
+   "una coppia"
+  ],
+  "two_pairs": [
+   "doppia coppia",
+   "due coppie"
+  ],
+  "three_kind": [
+   "tris",
+   "tre uguali"
+  ],
+  "four_kind": [
+   "poker",
+   "quattro uguali"
+  ],
+  "small": [
+   "scala piccola",
+   "scala corta"
+  ],
+  "large": [
+   "scala grande",
+   "scala lunga"
+  ],
+  "house": [
+   "full",
+   "full house"
+  ],
+  "chance": [
+   "chance",
+   "chance"
+  ],
+  "yatzy": [
+   "yatzy",
+   "yatzy"
+  ]
+ },
+ "faces": {
+  "1": [
+   "gli uno"
+  ],
+  "2": [
+   "i due"
+  ],
+  "3": [
+   "i tre"
+  ],
+  "4": [
+   "i quattro"
+  ],
+  "5": [
+   "i cinque"
+  ],
+  "6": [
+   "i sei"
+  ]
+ },
+ "say": {
+  "intro": "Benvenuto a Yatzy!",
+  "welcome_back": "Bentornato a Yatzy.",
+  "bye": "La partita è salvata. Di' gioca a yatzy per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuno",
+  "nothing": "nessuno",
+  "intro_rules": "Giochiamo a turno: tre tiri con cinque dadi, e il turno va su una di quindici righe. Di' tira, tieni i dadi che vuoi - tieni i cinque - e di' dove va: sui sei, full.",
+  "intro_real": "Giochiamo a turno: tiri i tuoi dadi, al massimo tre volte, e mi dici cosa hai fatto - 3 3 5 6 1 - e poi dove va: sui sei, full. Io tiro i miei sullo schermo.",
+  "i_start": "Comincio io.",
+  "your_turn": "Tocca a te - di' tira.",
+  "your_turn_real": "Tocca a te - tira i tuoi dadi e dimmi cosa hai fatto.",
+  "you_rolled": "Hai tirato {dice}.",
+  "roll_again": "Tienine alcuni e ritira (tiri rimasti: {n}), o di' dove va.",
+  "last_roll": "Era l'ultimo tiro - dove va?",
+  "you_scored": "{score} su {cat}.",
+  "i_scored": "Segno {score} su {cat}.",
+  "bonus_you": "Così prendi il bonus di 50!",
+  "bonus_me": "Così prendo il bonus di 50.",
+  "i_rolled": "Tiro: {dice}.",
+  "i_keep_roll": "Tengo {dice} e ritiro.",
+  "i_roll_all": "Ritiro tutti i dadi.",
+  "status": "Tu hai {you} punti, io ne ho {me}.",
+  "open": "Ancora libere: {cats}.",
+  "used": "{cat} è già usata.",
+  "roll_first": "Prima tira - di' tira.",
+  "roll_first_real": "Prima tira, e dimmi cosa hai fatto.",
+  "no_rolls": "Niente più tiri - di' dove va.",
+  "five_dice": "Ho sentito {n} dadi - dimmeli tutti e cinque.",
+  "real_say": "Dimmi i cinque dadi che hai tirato, per esempio 3 3 5 6 1.",
+  "kept_all": "Allora di' dove va.",
+  "keep_what": "Quali? Hai {dice}.",
+  "say_what": "Di' tira, quali dadi tieni, o dove va.",
+  "hint_keep": "Io terrei {dice}.",
+  "hint_score": "Io lo segnerei su {cat} per {score}.",
+  "you_win": "{you} a {me} - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "i_win": "{me} a {you} - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "draw": "{you} pari - è patta.",
+  "help": "Di' tira. Tieni dadi col numero - tieni 6 6 4 - o col nome - tieni i cinque - e ritira. Di' dove va - sui sei, doppia coppia, chance. Chiedi cosa resta, il punteggio, o un suggerimento.",
+  "help_real": "Tira i tuoi dadi e di' cosa hai fatto - 3 3 5 6 1. Ritira e dimmi di nuovo i cinque dadi. Di' dove va - sui sei, doppia coppia, chance. Chiedi cosa resta, il punteggio, o un suggerimento."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "rolls_left": "tiri rimasti: {n}",
+  "bonus": "Bonus",
+  "total": "Totale",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Yatzy",
+  "description": "Yatzy con Emkay con la voce - le regole scandinave, quindici righe. Di' tira, tieni i dadi che vuoi, e di' dove va - o tira i tuoi dadi e di' a Emkay cosa hai fatto. Emkay tira i suoi sullo schermo e tiene entrambi i fogli. Di' \"gioca a yatzy\".",
+  "examples": [
+   "gioca a yatzy",
+   "tira",
+   "tieni i cinque",
+   "tieni 6 6 4",
+   "sui sei",
+   "full",
+   "cosa resta",
+   "gioca a yatzy con dadi veri",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Yatzy",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "points": "Punti (tu – Emkay)",
+  "dice_kind": "Dadi"
+ },
+ "cp_dice": {
+  "label": "I tuoi dadi",
+  "screen": "Sullo schermo",
+  "real": "Dadi veri - lo dici a Emkay"
+ }
+}

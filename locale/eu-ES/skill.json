@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy Emkayrekin ahotsez - arau eskandinaviarrak, hamabost lerro. Esan bota, gorde nahi dituzun dadoak, eta esan non doan - edo bota zure dadoak eta esan Emkayri zer atera duzun. Emkayk bereak pantailan botatzen ditu eta bi orriak eramaten ditu. Esan \"jokatu yatzy\".",
+  "examples": [
+    "jokatu yatzy",
+    "bota",
+    "gorde bostekoak",
+    "gorde 6 6 4",
+    "seikoetan",
+    "full",
+    "zer geratzen da",
+    "jokatu yatzy benetako dadoekin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

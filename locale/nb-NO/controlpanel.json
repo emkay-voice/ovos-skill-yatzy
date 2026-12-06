@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "Spillet",
+ "yatzy.none": "Ingen lagret spill – si spill for å starte et.",
+ "yatzy.playing": "Spillet er i gang nå.",
+ "yatzy.play": "Spill på enheten",
+ "yatzy.started": "Det starter på enheten.",
+ "yatzy.reset": "Begynn på nytt",
+ "yatzy.was_reset": "Det lagrede spillet er borte.",
+ "yatzy.confirm_reset": "Kaste det lagrede spillet?",
+ "yatzy.stop": "Stopp spillet",
+ "yatzy.settings": "Innstillinger",
+ "yatzy.pictures": "Vis bilder",
+ "yatzy.layout": "Skjermretning",
+ "yatzy.layout_auto": "Slik skjermen står",
+ "yatzy.layout_portrait": "Stående",
+ "yatzy.layout_landscape": "Liggende",
+ "yatzy.points": "Poeng (du – Emkay)",
+ "yatzy.dice_kind": "Terninger",
+ "yatzy.intro": "Yatzy med Emkay med stemmen - de skandinaviske reglene, femten rader. Si kast, behold de terningene du vil, og si hvor det skal - eller kast med dine egne terninger og si til Emkay hva du fikk. Emkay kaster sine på skjermen og holder styr på begge lappene. Si \"spill yatzy\".",
+ "yatzy.rules": "Regler • Fem terninger, tre kast per tur. Etter et kast beholder du de terningene du vil og kaster resten på nytt - eller stopper. • Så skrives turen på en av dine 15 rader - hver rad én gang. Passer ikke terningene, får en rad 0. • Enere til seksere: summen av de terningene. 63 eller mer i de seks øverste gir en bonus på 50. • Ett par, to par, tre like og fire like: summen av de terningene. Liten straight 1-5: 15. Stor straight 2-6: 20. Hus (tre og to): summen. Sjanse: alle fem. Yatzy (fem like): 50. • Når begge lappene er fulle, vinner flest poeng. Ekte terninger? Kast og si til Emkay hva du fikk: 3 3 5 6 1."
+}

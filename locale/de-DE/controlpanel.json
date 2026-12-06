@@ -1,0 +1,22 @@
+{
+ "yatzy.title": "Yatzy",
+ "yatzy.game": "Das Spiel",
+ "yatzy.none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+ "yatzy.playing": "Das Spiel läuft gerade.",
+ "yatzy.play": "Auf dem Gerät spielen",
+ "yatzy.started": "Es startet auf dem Gerät.",
+ "yatzy.reset": "Neu anfangen",
+ "yatzy.was_reset": "Das gespeicherte Spiel ist weg.",
+ "yatzy.confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+ "yatzy.stop": "Spiel beenden",
+ "yatzy.settings": "Einstellungen",
+ "yatzy.pictures": "Bilder zeigen",
+ "yatzy.layout": "Bildschirmausrichtung",
+ "yatzy.layout_auto": "Wie der Bildschirm steht",
+ "yatzy.layout_portrait": "Hochformat",
+ "yatzy.layout_landscape": "Querformat",
+ "yatzy.points": "Punkte (du – Emkay)",
+ "yatzy.dice_kind": "Würfel",
+ "yatzy.intro": "Yatzy mit Emkay per Stimme - die skandinavischen Regeln, fünfzehn Zeilen. Sag würfeln, behalte die Würfel, die du willst, und sag, wohin es kommt - oder würfle mit deinen eigenen Würfeln und sag Emkay, was du hast. Emkay würfelt auf dem Bildschirm und führt beide Blöcke. Sag \"spiele Yatzy\".",
+ "yatzy.rules": "Regeln • Fünf Würfel, drei Würfe pro Zug. Nach einem Wurf behältst du die Würfel, die du willst, und würfelst den Rest noch einmal - oder hörst auf. • Dann kommt der Zug in eine deiner 15 Zeilen - jede Zeile einmal. Passen die Würfel nicht, bekommt eine Zeile 0. • Einser bis Sechser: die Summe dieser Würfel. 63 oder mehr oben gibt einen Bonus von 50. • Ein Paar, zwei Paare, Dreier- und Viererpasch: die Summe dieser Würfel. Kleine Straße 1-5: 15. Große Straße 2-6: 20. Full House (drei und zwei): die Summe. Chance: alle fünf. Yatzy (fünf gleiche): 50. • Sind beide Blöcke voll, gewinnen die meisten Punkte. Echte Würfel? Würfle und sag Emkay, was du hast: 3 3 5 6 1."
+}

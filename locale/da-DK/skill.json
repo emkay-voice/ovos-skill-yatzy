@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Yatzy med Emkay med stemmen - de skandinaviske regler, femten linjer. Sig slå, behold dem du vil, og sig hvor det skal skrives - eller slå med dine egne terninger og sig til Emkay, hvad du fik. Emkay slår sine på skærmen og holder styr på begge sedler. Sig \"spil yatzy\".",
+  "examples": [
+    "spil yatzy",
+    "slå",
+    "behold femmerne",
+    "behold 6 6 4",
+    "på seksere",
+    "fuldt hus",
+    "hvad er tilbage",
+    "spil yatzy med rigtige terninger",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}

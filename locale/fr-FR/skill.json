@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-yatzy.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-yatzy",
+  "package_name": "ovos-skill-yatzy",
+  "pip_spec": "ovos-skill-yatzy",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Yatzy",
+  "description": "Le Yatzy avec Emkay, à la voix - les règles scandinaves, quinze lignes. Dis lance, garde les dés que tu veux, et dis où ça va - ou lance tes propres dés et dis à Emkay ce que tu as. Emkay lance les siens à l'écran et tient les deux feuilles. Dis \"joue au yatzy\".",
+  "examples": [
+    "joue au yatzy",
+    "lance",
+    "garde les cinq",
+    "garde 6 6 4",
+    "sur les six",
+    "full",
+    "qu'est-ce qui reste",
+    "joue au yatzy avec de vrais dés",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png"
+}
