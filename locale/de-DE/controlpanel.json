@@ -21,5 +21,7 @@
  "yatzy.rules": "Regeln • Fünf Würfel, drei Würfe pro Zug. Nach einem Wurf behältst du die Würfel, die du willst, und würfelst den Rest noch einmal - oder hörst auf. • Dann kommt der Zug in eine deiner 15 Zeilen - jede Zeile einmal. Passen die Würfel nicht, bekommt eine Zeile 0. • Einser bis Sechser: die Summe dieser Würfel. 63 oder mehr oben gibt einen Bonus von 50. • Ein Paar, zwei Paare, Dreier- und Viererpasch: die Summe dieser Würfel. Kleine Straße 1-5: 15. Große Straße 2-6: 20. Full House (drei und zwei): die Summe. Chance: alle fünf. Yatzy (fünf gleiche): 50. • Sind beide Blöcke voll, gewinnen die meisten Punkte. Echte Würfel? Würfle und sag Emkay, was du hast: 3 3 5 6 1.",
  "yatzy.dice_label": "Deine Würfel",
  "yatzy.dice_screen": "Auf dem Bildschirm",
- "yatzy.dice_real": "Echte Würfel - du sagst es Emkay"
+ "yatzy.dice_real": "Echte Würfel - du sagst es Emkay",
+ "yatzy.answer_seconds": "Bedenkzeit (Sekunden)",
+ "yatzy.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

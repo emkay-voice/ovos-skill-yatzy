@@ -21,5 +21,7 @@
  "yatzy.rules": "Regler • Fem terninger, tre slag om turen. Efter et slag beholder du dem, du vil, og slår med resten igen - eller stopper. • Så skrives turen på en af dine 15 linjer - hver linje én gang. Passer terningerne ikke, får en linje 0. • Enere til seksere: summen af de terninger. 63 eller mere i de seks øverste giver en bonus på 50. • Et par, to par, tre ens og fire ens: summen af de terninger. Lille straight 1-5: 15. Stor straight 2-6: 20. Fuldt hus (tre og to): summen. Chance: alle fem. Yatzy (fem ens): 50. • Når begge sedler er fulde, vinder flest point. Rigtige terninger? Slå og sig til Emkay, hvad du fik: 3 3 5 6 1.",
  "yatzy.dice_label": "Dine terninger",
  "yatzy.dice_screen": "På skærmen",
- "yatzy.dice_real": "Rigtige terninger - du siger til Emkay"
+ "yatzy.dice_real": "Rigtige terninger - du siger til Emkay",
+ "yatzy.answer_seconds": "Betænkningstid (sekunder)",
+ "yatzy.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse."
 }

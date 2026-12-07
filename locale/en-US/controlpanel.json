@@ -21,5 +21,7 @@
  "yatzy.rules": "Rules • Five dice, three rolls a turn. After a roll, keep the dice you like and roll the rest again - or stop. • Then put the turn on one of your 15 lines - each line once. If the dice do not fit, a line gets 0. • Ones to sixes: the sum of those dice. 63 or more in the top six gives a bonus of 50. • One pair, two pairs, three and four of a kind: the sum of those dice. Small straight 1-5: 15. Large straight 2-6: 20. Full house (three and two): the sum. Chance: all five. Yatzy (five the same): 50. • When both sheets are full, the most points wins. Real dice? Roll and tell Emkay what you got: 3 3 5 6 1.",
  "yatzy.dice_label": "Your dice",
  "yatzy.dice_screen": "On the screen",
- "yatzy.dice_real": "Real dice - you tell Emkay"
+ "yatzy.dice_real": "Real dice - you tell Emkay",
+ "yatzy.answer_seconds": "Time to think (seconds)",
+ "yatzy.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

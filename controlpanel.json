@@ -109,6 +109,16 @@
        "label": "yatzy.dice_real"
       }
      ]
+    },
+    {
+     "name": "answer_seconds",
+     "label": "yatzy.answer_seconds",
+     "hint": "yatzy.answer_seconds.hint",
+     "type": "number",
+     "default": 60,
+     "min": 10,
+     "max": 300,
+     "step": 10
     }
    ]
   }

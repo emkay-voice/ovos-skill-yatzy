@@ -21,5 +21,7 @@
  "yatzy.rules": "Arauak • Bost dado, hiru jaurtiketa txandako. Jaurtiketa baten ondoren, gorde nahi dituzun dadoak eta bota gainerakoak berriro - edo gelditu. • Gero txanda zure 15 lerroetako batean idazten da - lerro bakoitza behin. Dadoak ez badatoz, lerro batek 0 jasotzen du. • Batekoak seikoetaraino: dado horien batura. Goiko seietan 63 edo gehiago lortzeak 50eko bonusa ematen du. • Bikote bat, bi bikote, hiruko eta lauko: dado horien batura. Eskailera txikia 1-5: 15. Eskailera handia 2-6: 20. Full (hiru eta bi): batura. Zoria: bostak. Yatzy (bost berdin): 50. • Bi orriak beteta daudenean, puntu gehien dituenak irabazten du. Benetako dadoak? Bota eta esan Emkayri zer atera duzun: 3 3 5 6 1.",
  "yatzy.dice_label": "Zure dadoak",
  "yatzy.dice_screen": "Pantailan",
- "yatzy.dice_real": "Benetako dadoak - Emkayri esaten diozu"
+ "yatzy.dice_real": "Benetako dadoak - Emkayri esaten diozu",
+ "yatzy.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "yatzy.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }
