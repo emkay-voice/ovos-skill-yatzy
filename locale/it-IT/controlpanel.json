@@ -21,5 +21,7 @@
  "yatzy.rules": "Regole • Cinque dadi, tre tiri a turno. Dopo un tiro tieni i dadi che vuoi e ritira gli altri - o ti fermi. • Poi il turno va su una delle tue 15 righe - ogni riga una volta. Se i dadi non vanno bene, una riga prende 0. • Dagli uno ai sei: la somma di quei dadi. 63 o più in alto danno un bonus di 50. • Coppia, doppia coppia, tris e poker: la somma di quei dadi. Scala piccola 1-5: 15. Scala grande 2-6: 20. Full (tre e due): la somma. Chance: tutti e cinque. Yatzy (cinque uguali): 50. • Quando i due fogli sono pieni, vince chi ha più punti. Dadi veri? Tira e di' a Emkay cosa hai fatto: 3 3 5 6 1.",
  "yatzy.dice_label": "I tuoi dadi",
  "yatzy.dice_screen": "Sullo schermo",
- "yatzy.dice_real": "Dadi veri - lo dici a Emkay"
+ "yatzy.dice_real": "Dadi veri - lo dici a Emkay",
+ "yatzy.answer_seconds": "Tempo per pensare (secondi)",
+ "yatzy.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }
