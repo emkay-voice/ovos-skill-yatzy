@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#9F1239' width='50' height='50' style='vertical-align:bottom'/> Yatzy
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/icon.png' card_color='#9F1239' width='50' height='50' style='vertical-align:bottom'/> Yatzy
 
 **Yatzy with Emkay, by voice – the Scandinavian rules, fifteen lines.** Say *roll*, keep the dice you
 like – *"keep the fives"*, *"keep 6 6 4"* – and say where it goes: *"on sixes"*, *"full house"*. Or
@@ -6,7 +6,7 @@ roll your own dice at the table and tell Emkay what you got: *"3 3 5 6 1"*. Emka
 dice on the screen, says how it plays them, and keeps both score sheets. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Yatzy on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Yatzy on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/screenshot.png' alt='Yatzy on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-yatzy/main/screenshot-portrait.png' alt='Yatzy on a standing screen' height='300'/>
 
 ## Examples
 
